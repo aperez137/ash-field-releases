@@ -1,0 +1,125 @@
+{
+  "channel": "stable",
+  "releases": [
+    {
+      "version": "0.16.1",
+      "tag": "v0.16.1",
+      "date": "2026-12-14",
+      "min_from": "0.3.0",
+      "manual_steps": [
+        "On a computer installed before 0.16.1, firewall.sh needs: sudo apt-get install -y nftables."
+      ],
+      "notes": "firewall.sh says clearly when nft is missing; installer adds nftables"
+    },
+    {
+      "version": "0.16.2",
+      "tag": "v0.16.2",
+      "date": "2026-12-14",
+      "min_from": "0.3.0",
+      "manual_steps": [
+        "On the computer, replace firewall.sh with the 0.16.2 one."
+      ],
+      "notes": "firewall.sh: apply --try replaces an earlier timer and never leaves rules loaded without one"
+    },
+    {
+      "version": "0.16.3",
+      "tag": "v0.16.3",
+      "date": "2026-12-14",
+      "min_from": "0.3.0",
+      "manual_steps": [
+        "Everyone signed in to a unit is signed out once and signs in again (the session cookie has a new name)."
+      ],
+      "notes": "Each unit uses a session cookie name of its own"
+    },
+    {
+      "version": "0.16.4",
+      "tag": "v0.16.4",
+      "date": "2026-12-14",
+      "min_from": "0.3.0",
+      "manual_steps": [
+        "None."
+      ],
+      "notes": "Documentation: backup and restore verified on a clean computer"
+    },
+    {
+      "version": "0.16.5",
+      "tag": "v0.16.5",
+      "date": "2026-12-14",
+      "min_from": "0.3.0",
+      "manual_steps": [
+        "None."
+      ],
+      "notes": "Documentation: backup destination notes in the backlog"
+    },
+    {
+      "version": "0.16.6",
+      "tag": "v0.16.6",
+      "date": "2026-12-14",
+      "min_from": "0.3.0",
+      "manual_steps": [
+        "None."
+      ],
+      "notes": "Documentation: WireGuard hub-and-spoke idea in the backlog"
+    },
+    {
+      "version": "0.17.0",
+      "tag": "v0.17.0",
+      "date": "2026-12-14",
+      "min_from": "0.3.0",
+      "manual_steps": [
+        "Optional: nothing to do. The data path is off until an admin turns it on under Data path on the hub."
+      ],
+      "notes": "Optional WireGuard data path, hub and spoke (control plane)"
+    },
+    {
+      "version": "0.17.1",
+      "tag": "v0.17.1",
+      "date": "2026-12-15",
+      "min_from": "0.3.0",
+      "manual_steps": [
+        "If the firewall is installed, run: sudo bash firewall.sh apply --try 120, then confirm"
+      ],
+      "notes": "The firewall now lets the containers on the same computer reach its ports (FU_FW_LOCAL_IFACES); the Add a unit screen shows the join command with sudo and --ca; the command line shows the real error when a join fails."
+    },
+    {
+      "version": "0.18.0",
+      "tag": "v0.18.0",
+      "date": "2026-12-15",
+      "min_from": "0.3.0",
+      "manual_steps": [
+        "Rebuild the hub image once (docker compose --profile hub up -d --build); then, under Releases, give the catalog address and the public key"
+      ],
+      "notes": "Release channel: the hub reads a signed catalog of versions, shows when a newer one is out (Releases screen, mark in Units), and keeps its token private. Nothing installs by itself."
+    },
+    {
+      "version": "0.18.1",
+      "tag": "v0.18.1",
+      "date": "2026-12-15",
+      "min_from": "0.3.0",
+      "manual_steps": [
+        "None; only the signing script changed"
+      ],
+      "notes": "Fix: sign_catalog.py looked for the private key under another file name than the package script uses (key.pem)."
+    },
+    {
+      "version": "0.18.2",
+      "tag": "v0.18.2",
+      "date": "2026-12-16",
+      "min_from": "0.3.0",
+      "manual_steps": [
+        "None; documentation only"
+      ],
+      "notes": "Documentation only: the key rotation is postponed until the first client, and the proposed source of the release catalog is recorded."
+    },
+    {
+      "version": "0.18.3",
+      "tag": "v0.18.3",
+      "date": "2026-12-16",
+      "min_from": "0.3.0",
+      "manual_steps": [
+        "None; the owner creates the public releases repository when ready"
+      ],
+      "notes": "Publishing the release catalog: a script signs it and publishes it to a public releases repository, the way ASH does."
+    }
+  ]
+}
