@@ -2,124 +2,102 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.18.7",
-      "tag": "v0.18.7",
+      "version": "0.23.1",
+      "tag": "v0.23.1",
       "date": "2026-12-16",
       "min_from": "0.3.0",
-      "manual_steps": [
-        "Rebuild the images when updating: docker compose --profile hub up -d --build"
-      ],
-      "notes": "The image now includes the ip tool that the WireGuard data path needs."
+      "manual_steps": [],
+      "notes": "Hub installer: the compose project is named ash-field-hub, not unit. Verified on a clean Debian 13 VM. Units: no change."
     },
     {
-      "version": "0.18.8",
-      "tag": "v0.18.8",
+      "version": "0.24.0",
+      "tag": "v0.24.0",
       "date": "2026-12-16",
       "min_from": "0.3.0",
-      "manual_steps": [
-        "None"
-      ],
-      "notes": "Documentation: the WireGuard data path is verified on the test VM (interface, handshake, traffic)."
+      "manual_steps": [],
+      "notes": "Hub installer: --update replaces the program of an installed hub with a newer signed package and goes back if the hub does not answer. Units: no change."
     },
     {
-      "version": "0.19.0",
-      "tag": "v0.19.0",
+      "version": "0.25.0",
+      "tag": "v0.25.0",
       "date": "2026-12-16",
       "min_from": "0.3.0",
       "manual_steps": [
-        "Optional: to use the data path, start with compose.vpn.yaml (see the lab guide). Without it nothing changes."
+        "Units: none. Hubs: the Update button needs the updater of this computer; run 'bash hub-updater.sh install release.pub' once in the hub's unit folder (hubs installed with 0.25.0 or later get it from the installer)."
       ],
-      "notes": "WireGuard data path without privileged services: a small network service makes the interface."
+      "notes": "Hub screen: an Update button on Releases installs a newer signed package on the hub itself, through an updater that runs on the hub's computer, and goes back if the hub does not answer. Units: no change."
     },
     {
-      "version": "0.19.1",
-      "tag": "v0.19.1",
+      "version": "0.25.1",
+      "tag": "v0.25.1",
       "date": "2026-12-16",
       "min_from": "0.3.0",
-      "manual_steps": [
-        "None"
-      ],
-      "notes": "Documentation: the network service for the WireGuard data path is verified on the test VM."
+      "manual_steps": [],
+      "notes": "The unit installer's message for the first administrator shows <name> and says to replace it. A hub updated to 0.25.0 or later can install this release with the Update button."
     },
     {
-      "version": "0.19.2",
-      "tag": "v0.19.2",
+      "version": "0.25.2",
+      "tag": "v0.25.2",
       "date": "2026-12-16",
       "min_from": "0.3.0",
-      "manual_steps": [
-        "None"
-      ],
-      "notes": "Documentation: the data path survives a restart of the hub and the unit."
+      "manual_steps": [],
+      "notes": "Sign-in says 'wrong name or password' or, when the name is locked, 'too many attempts: wait N minutes'. Hub and unit."
     },
     {
-      "version": "0.19.3",
-      "tag": "v0.19.3",
+      "version": "0.25.3",
+      "tag": "v0.25.3",
       "date": "2026-12-16",
       "min_from": "0.3.0",
-      "manual_steps": [
-        "If the data path is in use, rebuild with the same compose command: docker compose -f compose.yaml -f compose.vpn.yaml up -d --build --force-recreate"
-      ],
-      "notes": "WireGuard data path: routes to each peer and the MTU are now set, so traffic goes through the tunnel, not only the handshake."
+      "manual_steps": [],
+      "notes": "The updater says why a docker command failed (the last line of docker's error) instead of a cut-off command. Units and hub."
     },
     {
-      "version": "0.19.4",
-      "tag": "v0.19.4",
+      "version": "0.25.4",
+      "tag": "v0.25.4",
       "date": "2026-12-16",
       "min_from": "0.3.0",
-      "manual_steps": [
-        "None"
-      ],
-      "notes": "Documentation: traffic through the WireGuard tunnel is verified on the test VM."
+      "manual_steps": [],
+      "notes": "A lab tool to try the hub's way back with a package whose hub never answers. Hub and unit: no change."
     },
     {
-      "version": "0.20.0",
-      "tag": "v0.20.0",
+      "version": "0.25.5",
+      "tag": "v0.25.5",
       "date": "2026-12-16",
       "min_from": "0.3.0",
-      "manual_steps": [
-        "If the data path is in use: docker compose -f compose.yaml -f compose.vpn.yaml --profile hub up -d --build --force-recreate"
-      ],
-      "notes": "Data path screen shows the real state of the tunnel (interface, peers, last handshake) reported by the network service."
+      "manual_steps": [],
+      "notes": "Documentation only: the hub's update button and its way back are verified on a test hub. Hub and unit: no change."
     },
     {
-      "version": "0.20.1",
-      "tag": "v0.20.1",
-      "date": "2026-12-16",
+      "version": "0.25.6",
+      "tag": "v0.25.6",
+      "date": "2026-12-17",
       "min_from": "0.3.0",
-      "manual_steps": [
-        "None"
-      ],
-      "notes": "Documentation: the Data path status is verified on the test VM, healthy, stopped and recovered."
+      "manual_steps": [],
+      "notes": "The hub installer's closing message explains the firewall (forward chain, Docker's own rules). A unit joining an installer-made hub and the hub beside a lab ASH are verified. Hub and unit: no change in behavior."
     },
     {
-      "version": "0.20.2",
-      "tag": "v0.20.2",
-      "date": "2026-12-16",
+      "version": "0.26.0",
+      "tag": "v0.26.0",
+      "date": "2026-12-17",
       "min_from": "0.3.0",
-      "manual_steps": [
-        "None"
-      ],
-      "notes": "Documentation: closing and reopening a unit's data path is verified on the test VM."
+      "manual_steps": [],
+      "notes": "The hub can download a signed package from the release source (a private code repository with a read-only token), check the signature and keep it ready for Update this hub. Units: no change."
     },
     {
-      "version": "0.20.3",
-      "tag": "v0.20.3",
-      "date": "2026-12-16",
+      "version": "0.26.1",
+      "tag": "v0.26.1",
+      "date": "2026-12-17",
       "min_from": "0.3.0",
-      "manual_steps": [
-        "On a computer where the firewall was kept with confirm: run sudo bash firewall.sh confirm once more, then restart it to check that Docker starts"
-      ],
-      "notes": "Fix: the firewall's boot unit no longer breaks Docker's start after a reboot."
+      "manual_steps": [],
+      "notes": "A tool for the signing machine that attaches the signed package to the release of its tag. Hub and unit: no change."
     },
     {
-      "version": "0.20.4",
-      "tag": "v0.20.4",
-      "date": "2026-12-16",
+      "version": "0.26.2",
+      "tag": "v0.26.2",
+      "date": "2026-12-17",
       "min_from": "0.3.0",
-      "manual_steps": [
-        "None"
-      ],
-      "notes": "Documentation: the firewall boot fix is verified by restarting the test VM (Docker, containers, rules and tunnel come back by themselves)."
+      "manual_steps": [],
+      "notes": "The upload tool tells a rejected token from a missing tag. Hub and unit: no change."
     }
   ]
 }
