@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.25.2",
-      "tag": "v0.25.2",
-      "date": "2026-12-16",
-      "min_from": "0.3.0",
-      "manual_steps": [],
-      "notes": "Sign-in says 'wrong name or password' or, when the name is locked, 'too many attempts: wait N minutes'. Hub and unit."
-    },
-    {
       "version": "0.25.3",
       "tag": "v0.25.3",
       "date": "2026-12-16",
@@ -96,6 +88,14 @@
       "min_from": "0.3.0",
       "manual_steps": [],
       "notes": "Disabled buttons look disabled; the password check line is large and coloured by state; the Hub link text shows the command as code. Documentation and lab notes."
+    },
+    {
+      "version": "0.27.3",
+      "tag": "v0.27.3",
+      "date": "2026-12-18",
+      "min_from": "0.3.0",
+      "manual_steps": [],
+      "notes": "Updating a unit from the hub uses a dialog with the list of versions, notes and what happens, instead of a typed version; all confirmations in the unit, hub and maker use one dialog with the action named on the button; one message about an update at a time."
     }
   ]
 }
