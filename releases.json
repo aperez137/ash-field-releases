@@ -2,16 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.25.0",
-      "tag": "v0.25.0",
-      "date": "2026-12-16",
-      "min_from": "0.3.0",
-      "manual_steps": [
-        "Units: none. Hubs: the Update button needs the updater of this computer; run 'bash hub-updater.sh install release.pub' once in the hub's unit folder (hubs installed with 0.25.0 or later get it from the installer)."
-      ],
-      "notes": "Hub screen: an Update button on Releases installs a newer signed package on the hub itself, through an updater that runs on the hub's computer, and goes back if the hub does not answer. Units: no change."
-    },
-    {
       "version": "0.25.1",
       "tag": "v0.25.1",
       "date": "2026-12-16",
@@ -98,6 +88,14 @@
       "min_from": "0.3.0",
       "manual_steps": [],
       "notes": "Join with one code and a step by step Hub link screen on the unit; empty fingerprint is refused; highlighted notices; Look for new versions on the hub Units screen. Design note on onboarding, licensing and safeguards."
+    },
+    {
+      "version": "0.27.1",
+      "tag": "v0.27.1",
+      "date": "2026-12-18",
+      "min_from": "0.3.0",
+      "manual_steps": [],
+      "notes": "Users screen with password typed twice, Show button, live match check and confirmation, on the unit, hub and maker console; the example word NAME is refused as a user name; no Update button for a unit already on the newest version."
     }
   ]
 }
