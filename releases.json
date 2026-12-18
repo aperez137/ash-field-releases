@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.25.3",
-      "tag": "v0.25.3",
-      "date": "2026-12-16",
-      "min_from": "0.3.0",
-      "manual_steps": [],
-      "notes": "The updater says why a docker command failed (the last line of docker's error) instead of a cut-off command. Units and hub."
-    },
-    {
       "version": "0.25.4",
       "tag": "v0.25.4",
       "date": "2026-12-16",
@@ -96,6 +88,14 @@
       "min_from": "0.3.0",
       "manual_steps": [],
       "notes": "Updating a unit from the hub uses a dialog with the list of versions, notes and what happens, instead of a typed version; all confirmations in the unit, hub and maker use one dialog with the action named on the button; one message about an update at a time."
+    },
+    {
+      "version": "0.27.4",
+      "tag": "v0.27.4",
+      "date": "2026-12-18",
+      "min_from": "0.3.0",
+      "manual_steps": [],
+      "notes": "Progress bars for downloads and updates, the hub screen reconnects by itself after its own update; complete Hub link with Leave hub; an update under way shown on the unit; Update all on the hub."
     }
   ]
 }
