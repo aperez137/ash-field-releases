@@ -2,22 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.23.1",
-      "tag": "v0.23.1",
-      "date": "2026-12-16",
-      "min_from": "0.3.0",
-      "manual_steps": [],
-      "notes": "Hub installer: the compose project is named ash-field-hub, not unit. Verified on a clean Debian 13 VM. Units: no change."
-    },
-    {
-      "version": "0.24.0",
-      "tag": "v0.24.0",
-      "date": "2026-12-16",
-      "min_from": "0.3.0",
-      "manual_steps": [],
-      "notes": "Hub installer: --update replaces the program of an installed hub with a newer signed package and goes back if the hub does not answer. Units: no change."
-    },
-    {
       "version": "0.25.0",
       "tag": "v0.25.0",
       "date": "2026-12-16",
@@ -98,6 +82,22 @@
       "min_from": "0.3.0",
       "manual_steps": [],
       "notes": "The upload tool tells a rejected token from a missing tag. Hub and unit: no change."
+    },
+    {
+      "version": "0.26.3",
+      "tag": "v0.26.3",
+      "date": "2026-12-17",
+      "min_from": "0.3.0",
+      "manual_steps": [],
+      "notes": "The catalog publishing script no longer leaves a half-written clone when signing fails. The release path (upload, download, hub update) was verified on the lab. Hub and unit: no change."
+    },
+    {
+      "version": "0.27.0",
+      "tag": "v0.27.0",
+      "date": "2026-12-18",
+      "min_from": "0.3.0",
+      "manual_steps": [],
+      "notes": "Join with one code and a step by step Hub link screen on the unit; empty fingerprint is refused; highlighted notices; Look for new versions on the hub Units screen. Design note on onboarding, licensing and safeguards."
     }
   ]
 }
