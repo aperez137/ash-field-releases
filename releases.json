@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.25.1",
-      "tag": "v0.25.1",
-      "date": "2026-12-16",
-      "min_from": "0.3.0",
-      "manual_steps": [],
-      "notes": "The unit installer's message for the first administrator shows <name> and says to replace it. A hub updated to 0.25.0 or later can install this release with the Update button."
-    },
-    {
       "version": "0.25.2",
       "tag": "v0.25.2",
       "date": "2026-12-16",
@@ -96,6 +88,14 @@
       "min_from": "0.3.0",
       "manual_steps": [],
       "notes": "Users screen with password typed twice, Show button, live match check and confirmation, on the unit, hub and maker console; the example word NAME is refused as a user name; no Update button for a unit already on the newest version."
+    },
+    {
+      "version": "0.27.2",
+      "tag": "v0.27.2",
+      "date": "2026-12-18",
+      "min_from": "0.3.0",
+      "manual_steps": [],
+      "notes": "Disabled buttons look disabled; the password check line is large and coloured by state; the Hub link text shows the command as code. Documentation and lab notes."
     }
   ]
 }
