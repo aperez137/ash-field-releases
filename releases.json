@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.26.2",
-      "tag": "v0.26.2",
-      "date": "2026-12-17",
-      "min_from": "0.3.0",
-      "manual_steps": [],
-      "notes": "The upload tool tells a rejected token from a missing tag. Hub and unit: no change."
-    },
-    {
       "version": "0.26.3",
       "tag": "v0.26.3",
       "date": "2026-12-17",
@@ -100,6 +92,14 @@
       "min_from": "0.27.7",
       "manual_steps": [],
       "notes": "A hub that checks for releases is no longer told an old catalog by a file host's cache; the terminal of a console fits the visible page; one command publishes a release (maintainers)."
+    },
+    {
+      "version": "0.27.10",
+      "tag": "v0.27.10",
+      "date": "2026-12-19",
+      "min_from": "0.27.7",
+      "manual_steps": [],
+      "notes": "The update progress in the Units table shows the hub bar: a sliding track and named stages and says what to check when a unit stays waiting for its updater."
     }
   ]
 }
