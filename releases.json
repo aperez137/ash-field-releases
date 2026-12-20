@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.27.2",
-      "tag": "v0.27.2",
-      "date": "2026-12-18",
-      "min_from": "0.3.0",
-      "manual_steps": [],
-      "notes": "Disabled buttons look disabled; the password check line is large and coloured by state; the Hub link text shows the command as code. Documentation and lab notes."
-    },
-    {
       "version": "0.27.3",
       "tag": "v0.27.3",
       "date": "2026-12-18",
@@ -100,6 +92,16 @@
       "min_from": "0.27.7",
       "manual_steps": [],
       "notes": "Pressing Check while a look is already running no longer leaves a red 'a check is already running' message: the second ask joins the look in progress."
+    },
+    {
+      "version": "0.29.0",
+      "tag": "v0.29.0",
+      "date": "2026-12-20",
+      "min_from": "0.27.7",
+      "manual_steps": [
+        "Once per unit, to get the fu-tools command: sudo install -m 0755 /opt/ash-field-unit/unit/fu-tools /usr/local/bin/fu-tools (new installs do it by themselves)"
+      ],
+      "notes": "The engineer's tools are a menu in the unit's terminal (fu-tools): where am I, public address per way out, ping, traceroute, DNS, port check, web check, neighbours, listening ports; each with examples. The web Toolbox page of 0.28.0 is removed."
     }
   ]
 }
