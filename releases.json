@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.27.5",
-      "tag": "v0.27.5",
-      "date": "2026-12-18",
-      "min_from": "0.3.0",
-      "manual_steps": [],
-      "notes": "Test machines get network cards in VLANs (NAT, access, trunk; DHCP or fixed address; MAC, MTU) with a network agent and installer options; the installer sets up test machines; Find speed for serial consoles."
-    },
-    {
       "version": "0.27.6",
       "tag": "v0.27.6",
       "date": "2026-12-19",
@@ -102,6 +94,16 @@
       "min_from": "0.27.7",
       "manual_steps": [],
       "notes": "The tools menu: Where am I also shows the public address of each way out (after a typed yes), and container networks are no longer offered as ways out."
+    },
+    {
+      "version": "0.30.0",
+      "tag": "v0.30.0",
+      "date": "2026-12-20",
+      "min_from": "0.27.7",
+      "manual_steps": [
+        "On a unit installed before this version, start the scanner once: cd /opt/ash-field-unit/unit && sudo docker compose up -d --no-build netscan"
+      ],
+      "notes": "Network paths lists the ways out the computer really has (cable, Wi-Fi, phone, LTE modem) and an administrator can approve each one; nothing moves a route yet. The unit's web pages (Network paths, Test machines) also tell the engineer which command to use on the unit, with examples (from 0.29.3, which was never published on its own)."
     }
   ]
 }
