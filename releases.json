@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.27.4",
-      "tag": "v0.27.4",
-      "date": "2026-12-18",
-      "min_from": "0.3.0",
-      "manual_steps": [],
-      "notes": "Progress bars for downloads and updates, the hub screen reconnects by itself after its own update; complete Hub link with Leave hub; an update under way shown on the unit; Update all on the hub."
-    },
-    {
       "version": "0.27.5",
       "tag": "v0.27.5",
       "date": "2026-12-18",
@@ -102,6 +94,14 @@
       "min_from": "0.27.7",
       "manual_steps": [],
       "notes": "An update no longer puts an old program under the unit's image name: the test-machine network service runs the unit's image instead of rebuilding it from the program folder. Fixes the engineer's tools starting an old image."
+    },
+    {
+      "version": "0.29.2",
+      "tag": "v0.29.2",
+      "date": "2026-12-20",
+      "min_from": "0.27.7",
+      "manual_steps": [],
+      "notes": "The tools menu: Where am I also shows the public address of each way out (after a typed yes), and container networks are no longer offered as ways out."
     }
   ]
 }
