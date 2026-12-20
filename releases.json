@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.26.1",
-      "tag": "v0.26.1",
-      "date": "2026-12-17",
-      "min_from": "0.3.0",
-      "manual_steps": [],
-      "notes": "A tool for the signing machine that attaches the signed package to the release of its tag. Hub and unit: no change."
-    },
-    {
       "version": "0.26.2",
       "tag": "v0.26.2",
       "date": "2026-12-17",
@@ -100,6 +92,14 @@
       "min_from": "0.27.7",
       "manual_steps": [],
       "notes": "Test machines: the unit looks at the network of every running machine by itself and the table refreshes on its own."
+    },
+    {
+      "version": "0.27.9",
+      "tag": "v0.27.9",
+      "date": "2026-12-19",
+      "min_from": "0.27.7",
+      "manual_steps": [],
+      "notes": "A hub that checks for releases is no longer told an old catalog by a file host's cache; the terminal of a console fits the visible page; one command publishes a release (maintainers)."
     }
   ]
 }
