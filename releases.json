@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.26.3",
-      "tag": "v0.26.3",
-      "date": "2026-12-17",
-      "min_from": "0.3.0",
-      "manual_steps": [],
-      "notes": "The catalog publishing script no longer leaves a half-written clone when signing fails. The release path (upload, download, hub update) was verified on the lab. Hub and unit: no change."
-    },
-    {
       "version": "0.27.0",
       "tag": "v0.27.0",
       "date": "2026-12-18",
@@ -100,6 +92,14 @@
       "min_from": "0.27.7",
       "manual_steps": [],
       "notes": "The update progress in the Units table shows the hub bar: a sliding track and named stages and says what to check when a unit stays waiting for its updater."
+    },
+    {
+      "version": "0.27.12",
+      "tag": "v0.27.12",
+      "date": "2026-12-20",
+      "min_from": "0.27.7",
+      "manual_steps": [],
+      "notes": "The hub's Units banner answers (up to date or a newer version, what runs where, a check button that shows it works) and a unit that is behind gets Update to X. The unit can also recognise its own ways out (cable, Wi-Fi, phone over USB, LTE modem), read only: the first step of the first-connection work."
     }
   ]
 }
