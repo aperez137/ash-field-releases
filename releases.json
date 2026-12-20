@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.27.1",
-      "tag": "v0.27.1",
-      "date": "2026-12-18",
-      "min_from": "0.3.0",
-      "manual_steps": [],
-      "notes": "Users screen with password typed twice, Show button, live match check and confirmation, on the unit, hub and maker console; the example word NAME is refused as a user name; no Update button for a unit already on the newest version."
-    },
-    {
       "version": "0.27.2",
       "tag": "v0.27.2",
       "date": "2026-12-18",
@@ -100,6 +92,14 @@
       "min_from": "0.27.7",
       "manual_steps": [],
       "notes": "The unit has a Toolbox: one prompt on Work > Toolbox with DNS, port check, web check and public address, each with help and examples; internal networks only unless an administrator allows an outside range. Includes 0.27.13: a failed catalog look is read twice and retried, and the banner keeps what the last good look found."
+    },
+    {
+      "version": "0.28.1",
+      "tag": "v0.28.1",
+      "date": "2026-12-20",
+      "min_from": "0.27.7",
+      "manual_steps": [],
+      "notes": "Pressing Check while a look is already running no longer leaves a red 'a check is already running' message: the second ask joins the look in progress."
     }
   ]
 }
