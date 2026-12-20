@@ -2,16 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.27.6",
-      "tag": "v0.27.6",
-      "date": "2026-12-19",
-      "min_from": "0.3.0",
-      "manual_steps": [
-        "Units with test machines: after the update, run 'sudo bash updater.sh install' once in the unit folder (the host updater is a separate copy), then 'bash machines.sh up'. From then on updates bring the machines files by themselves."
-      ],
-      "notes": "Machines of 0.27.5 fixed on the bench (firewall rules, Docker), updates now carry the machines files, fixed address with mask and search domains, serial settings by hand, About with customer name and logo on hub and unit, grouped menu, addressing columns."
-    },
-    {
       "version": "0.27.7",
       "tag": "v0.27.7",
       "date": "2026-12-19",
@@ -104,6 +94,14 @@
         "On a unit installed before this version, start the scanner once: cd /opt/ash-field-unit/unit && sudo docker compose up -d --no-build netscan"
       ],
       "notes": "Network paths lists the ways out the computer really has (cable, Wi-Fi, phone, LTE modem) and an administrator can approve each one; nothing moves a route yet. The unit's web pages (Network paths, Test machines) also tell the engineer which command to use on the unit, with examples (from 0.29.3, which was never published on its own)."
+    },
+    {
+      "version": "0.31.0",
+      "tag": "v0.31.0",
+      "date": "2026-12-20",
+      "min_from": "0.27.7",
+      "manual_steps": [],
+      "notes": "Every test machine has the network tools: open its console or screen, sign in as tester and type fu-tools. The web pages say where each menu is."
     }
   ]
 }
