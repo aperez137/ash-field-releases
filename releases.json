@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.27.0",
-      "tag": "v0.27.0",
-      "date": "2026-12-18",
-      "min_from": "0.3.0",
-      "manual_steps": [],
-      "notes": "Join with one code and a step by step Hub link screen on the unit; empty fingerprint is refused; highlighted notices; Look for new versions on the hub Units screen. Design note on onboarding, licensing and safeguards."
-    },
-    {
       "version": "0.27.1",
       "tag": "v0.27.1",
       "date": "2026-12-18",
@@ -100,6 +92,14 @@
       "min_from": "0.27.7",
       "manual_steps": [],
       "notes": "The hub's Units banner answers (up to date or a newer version, what runs where, a check button that shows it works) and a unit that is behind gets Update to X. The unit can also recognise its own ways out (cable, Wi-Fi, phone over USB, LTE modem), read only: the first step of the first-connection work."
+    },
+    {
+      "version": "0.28.0",
+      "tag": "v0.28.0",
+      "date": "2026-12-20",
+      "min_from": "0.27.7",
+      "manual_steps": [],
+      "notes": "The unit has a Toolbox: one prompt on Work > Toolbox with DNS, port check, web check and public address, each with help and examples; internal networks only unless an administrator allows an outside range. Includes 0.27.13: a failed catalog look is read twice and retried, and the banner keeps what the last good look found."
     }
   ]
 }
