@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.26.0",
-      "tag": "v0.26.0",
-      "date": "2026-12-17",
-      "min_from": "0.3.0",
-      "manual_steps": [],
-      "notes": "The hub can download a signed package from the release source (a private code repository with a read-only token), check the signature and keep it ready for Update this hub. Units: no change."
-    },
-    {
       "version": "0.26.1",
       "tag": "v0.26.1",
       "date": "2026-12-17",
@@ -100,6 +92,14 @@
         "Units with test machines: the network agent now needs one more right (NET_RAW) to read the DHCP answers; the update brings compose.vmnet.yaml and restarts the machines service by itself. Hub: update with the Update button."
       ],
       "notes": "The address a test machine got by DHCP is shown (read from the server's answer, no software in the machine); Settings page for the customer's name and logo; the ASH mark in About stays; test machines table tidied."
+    },
+    {
+      "version": "0.27.8",
+      "tag": "v0.27.8",
+      "date": "2026-12-19",
+      "min_from": "0.27.7",
+      "manual_steps": [],
+      "notes": "Test machines: the unit looks at the network of every running machine by itself and the table refreshes on its own."
     }
   ]
 }
