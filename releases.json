@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.25.6",
-      "tag": "v0.25.6",
-      "date": "2026-12-17",
-      "min_from": "0.3.0",
-      "manual_steps": [],
-      "notes": "The hub installer's closing message explains the firewall (forward chain, Docker's own rules). A unit joining an installer-made hub and the hub beside a lab ASH are verified. Hub and unit: no change in behavior."
-    },
-    {
       "version": "0.26.0",
       "tag": "v0.26.0",
       "date": "2026-12-17",
@@ -98,6 +90,16 @@
         "Units with test machines: after the update, run 'sudo bash updater.sh install' once in the unit folder (the host updater is a separate copy), then 'bash machines.sh up'. From then on updates bring the machines files by themselves."
       ],
       "notes": "Machines of 0.27.5 fixed on the bench (firewall rules, Docker), updates now carry the machines files, fixed address with mask and search domains, serial settings by hand, About with customer name and logo on hub and unit, grouped menu, addressing columns."
+    },
+    {
+      "version": "0.27.7",
+      "tag": "v0.27.7",
+      "date": "2026-12-19",
+      "min_from": "0.3.0",
+      "manual_steps": [
+        "Units with test machines: the network agent now needs one more right (NET_RAW) to read the DHCP answers; the update brings compose.vmnet.yaml and restarts the machines service by itself. Hub: update with the Update button."
+      ],
+      "notes": "The address a test machine got by DHCP is shown (read from the server's answer, no software in the machine); Settings page for the customer's name and logo; the ASH mark in About stays; test machines table tidied."
     }
   ]
 }
