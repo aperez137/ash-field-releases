@@ -2,16 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.27.7",
-      "tag": "v0.27.7",
-      "date": "2026-12-19",
-      "min_from": "0.3.0",
-      "manual_steps": [
-        "Units with test machines: the network agent now needs one more right (NET_RAW) to read the DHCP answers; the update brings compose.vmnet.yaml and restarts the machines service by itself. Hub: update with the Update button."
-      ],
-      "notes": "The address a test machine got by DHCP is shown (read from the server's answer, no software in the machine); Settings page for the customer's name and logo; the ASH mark in About stays; test machines table tidied."
-    },
-    {
       "version": "0.27.8",
       "tag": "v0.27.8",
       "date": "2026-12-19",
@@ -102,6 +92,14 @@
       "min_from": "0.27.7",
       "manual_steps": [],
       "notes": "Every test machine has the network tools: open its console or screen, sign in as tester and type fu-tools. The web pages say where each menu is."
+    },
+    {
+      "version": "0.32.0",
+      "tag": "v0.32.0",
+      "date": "2026-12-20",
+      "min_from": "0.27.7",
+      "manual_steps": [],
+      "notes": "The radio agent can drive a computer's Wi-Fi through NetworkManager, with a way back to the previous connection. Not installed by default; nothing changes on existing units."
     }
   ]
 }
