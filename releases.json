@@ -2,16 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.40.0",
-      "tag": "v0.40.0",
-      "date": "2026-12-22",
-      "min_from": "0.39.0",
-      "manual_steps": [
-        "On a unit with test machines, run 'sudo bash machines.sh up' in the unit folder once so the machine service takes this version (running machines stop)."
-      ],
-      "notes": "Test machines: copies of what was changed in a machine (saved by a person, or kept by the unit before Reset, Delete and a restore), restore, remove, and a new machine made from a copy, also of a deleted machine."
-    },
-    {
       "version": "0.41.0",
       "tag": "v0.41.0",
       "date": "2026-12-22",
@@ -102,6 +92,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Image downloads for test machines retry and resume after a dropped connection."
+    },
+    {
+      "version": "0.47.0",
+      "tag": "v0.47.0",
+      "date": "2026-12-22",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Factory machine built from the Machines screen; cleaning of old program images, base downloads and half downloads."
     }
   ]
 }
