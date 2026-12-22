@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.38.0",
-      "tag": "v0.38.0",
-      "date": "2026-12-22",
-      "min_from": "0.37.0",
-      "manual_steps": [],
-      "notes": "Telemetry page: filter the syslog by device, level, kind, time and words, see which devices sent and how many, and download what the filters show as a text file; the page says how long events are kept."
-    },
-    {
       "version": "0.39.0",
       "tag": "v0.39.0",
       "date": "2026-12-22",
@@ -102,6 +94,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Hub install automation: first administrator and release settings made by the installer, no questions."
+    },
+    {
+      "version": "0.46.0",
+      "tag": "v0.46.0",
+      "date": "2026-12-22",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Unit name editable from Settings; optional engineer station (install.sh --desktop)."
     }
   ]
 }
