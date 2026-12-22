@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.29.1",
-      "tag": "v0.29.1",
-      "date": "2026-12-20",
-      "min_from": "0.27.7",
-      "manual_steps": [],
-      "notes": "An update no longer puts an old program under the unit's image name: the test-machine network service runs the unit's image instead of rebuilding it from the program folder. Fixes the engineer's tools starting an old image."
-    },
-    {
       "version": "0.29.2",
       "tag": "v0.29.2",
       "date": "2026-12-20",
@@ -106,6 +98,16 @@
         "On a unit with test machines, run 'sudo bash machines.sh up' in the unit folder once so the machine service takes this version (running machines stop)."
       ],
       "notes": "Test machines: copies of what was changed in a machine (saved by a person, or kept by the unit before Reset, Delete and a restore), restore, remove, and a new machine made from a copy, also of a deleted machine."
+    },
+    {
+      "version": "0.41.0",
+      "tag": "v0.41.0",
+      "date": "2026-12-22",
+      "min_from": "0.40.0",
+      "manual_steps": [
+        "Only if the unit does not answer on TCP after the update: in the unit folder run 'sudo docker compose up -d unit unit-net portal' once (the TCP syslog port is a new published port; a person at the unit)."
+      ],
+      "notes": "Syslog over TCP (line and length-prefixed messages, limits per connection); the TFTP record names the SHA-256 of the file a device loaded."
     }
   ]
 }
