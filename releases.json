@@ -2,16 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.36.0",
-      "tag": "v0.36.0",
-      "date": "2026-12-22",
-      "min_from": "0.35.0",
-      "manual_steps": [
-        "On a unit with test machines, run 'sudo bash machines.sh up' in the unit folder once so the machine service takes this version."
-      ],
-      "notes": "New Tools page: the engineer's tools (ping, trace, DNS, ports, web, neighbours and more) run inside a test machine from the browser, through the machine's agent; nothing is opened in the machine."
-    },
-    {
       "version": "0.37.0",
       "tag": "v0.37.0",
       "date": "2026-12-22",
@@ -106,6 +96,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "The installer also gives the computer the unit's name as its host name."
+    },
+    {
+      "version": "0.44.0",
+      "tag": "v0.44.0",
+      "date": "2026-12-22",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "The hub holds the owner's public SSH key and the installer puts it in root's authorized keys (root by key only)."
     }
   ]
 }
