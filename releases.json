@@ -2,16 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.37.0",
-      "tag": "v0.37.0",
-      "date": "2026-12-22",
-      "min_from": "0.36.0",
-      "manual_steps": [
-        "On a unit with test machines, run 'sudo bash machines.sh up' in the unit folder once so the machine service takes this version."
-      ],
-      "notes": "Tools page: an administrator can put the tools into a test machine made before they were added, through its agent; tool texts say 'this computer'; an administrator can allow the lookups that reach outside private networks."
-    },
-    {
       "version": "0.38.0",
       "tag": "v0.38.0",
       "date": "2026-12-22",
@@ -104,6 +94,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "The hub holds the owner's public SSH key and the installer puts it in root's authorized keys (root by key only)."
+    },
+    {
+      "version": "0.45.0",
+      "tag": "v0.45.0",
+      "date": "2026-12-22",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Hub install automation: first administrator and release settings made by the installer, no questions."
     }
   ]
 }
