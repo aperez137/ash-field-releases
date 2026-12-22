@@ -2,16 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.29.0",
-      "tag": "v0.29.0",
-      "date": "2026-12-20",
-      "min_from": "0.27.7",
-      "manual_steps": [
-        "Once per unit, to get the fu-tools command: sudo install -m 0755 /opt/ash-field-unit/unit/fu-tools /usr/local/bin/fu-tools (new installs do it by themselves)"
-      ],
-      "notes": "The engineer's tools are a menu in the unit's terminal (fu-tools): where am I, public address per way out, ping, traceroute, DNS, port check, web check, neighbours, listening ports; each with examples. The web Toolbox page of 0.28.0 is removed."
-    },
-    {
       "version": "0.29.1",
       "tag": "v0.29.1",
       "date": "2026-12-20",
@@ -106,6 +96,16 @@
       "min_from": "0.38.0",
       "manual_steps": [],
       "notes": "Settings: an administrator sets how many days the unit keeps console records, syslog, events, the audit record and configuration backups (1 to 365, default 15), from the page instead of the environment."
+    },
+    {
+      "version": "0.40.0",
+      "tag": "v0.40.0",
+      "date": "2026-12-22",
+      "min_from": "0.39.0",
+      "manual_steps": [
+        "On a unit with test machines, run 'sudo bash machines.sh up' in the unit folder once so the machine service takes this version (running machines stop)."
+      ],
+      "notes": "Test machines: copies of what was changed in a machine (saved by a person, or kept by the unit before Reset, Delete and a restore), restore, remove, and a new machine made from a copy, also of a deleted machine."
     }
   ]
 }
