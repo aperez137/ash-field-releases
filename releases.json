@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.28.0",
-      "tag": "v0.28.0",
-      "date": "2026-12-20",
-      "min_from": "0.27.7",
-      "manual_steps": [],
-      "notes": "The unit has a Toolbox: one prompt on Work > Toolbox with DNS, port check, web check and public address, each with help and examples; internal networks only unless an administrator allows an outside range. Includes 0.27.13: a failed catalog look is read twice and retried, and the banner keeps what the last good look found."
-    },
-    {
       "version": "0.28.1",
       "tag": "v0.28.1",
       "date": "2026-12-20",
@@ -106,6 +98,14 @@
         "On a unit with test machines, run 'sudo bash machines.sh up' in the unit folder once so the machine service takes this version."
       ],
       "notes": "Tools page: an administrator can put the tools into a test machine made before they were added, through its agent; tool texts say 'this computer'; an administrator can allow the lookups that reach outside private networks."
+    },
+    {
+      "version": "0.38.0",
+      "tag": "v0.38.0",
+      "date": "2026-12-22",
+      "min_from": "0.37.0",
+      "manual_steps": [],
+      "notes": "Telemetry page: filter the syslog by device, level, kind, time and words, see which devices sent and how many, and download what the filters show as a text file; the page says how long events are kept."
     }
   ]
 }
