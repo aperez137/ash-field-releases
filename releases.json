@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.32.0",
-      "tag": "v0.32.0",
-      "date": "2026-12-20",
-      "min_from": "0.27.7",
-      "manual_steps": [],
-      "notes": "The radio agent can drive a computer's Wi-Fi through NetworkManager, with a way back to the previous connection. Not installed by default; nothing changes on existing units."
-    },
-    {
       "version": "0.34.0",
       "tag": "v0.34.0",
       "date": "2026-12-20",
@@ -108,6 +100,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Fix: scp to the unit no longer ends in 'fsetstat: Permission denied' after the file arrived."
+    },
+    {
+      "version": "0.43.0",
+      "tag": "v0.43.0",
+      "date": "2026-12-22",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "The hub serves the signed installer: one line on a new computer downloads the newest signed package, checks it, installs and joins with a join code; the unit's name is given at install."
     }
   ]
 }
