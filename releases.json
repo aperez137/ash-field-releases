@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.29.2",
-      "tag": "v0.29.2",
-      "date": "2026-12-20",
-      "min_from": "0.27.7",
-      "manual_steps": [],
-      "notes": "The tools menu: Where am I also shows the public address of each way out (after a typed yes), and container networks are no longer offered as ways out."
-    },
-    {
       "version": "0.30.0",
       "tag": "v0.30.0",
       "date": "2026-12-20",
@@ -108,6 +100,16 @@
         "Only if the unit does not answer on TCP after the update: in the unit folder run 'sudo docker compose up -d unit unit-net portal' once (the TCP syslog port is a new published port; a person at the unit)."
       ],
       "notes": "Syslog over TCP (line and length-prefixed messages, limits per connection); the TFTP record names the SHA-256 of the file a device loaded."
+    },
+    {
+      "version": "0.42.0",
+      "tag": "v0.42.0",
+      "date": "2026-12-22",
+      "min_from": "0.41.0",
+      "manual_steps": [
+        "Only if devices cannot reach the file servers after the update: in the unit folder run 'sudo docker compose up -d unit unit-net portal' once (FTP 21, passive 30000-30009 and SFTP/SCP 2222 are new published ports; a person at the unit)."
+      ],
+      "notes": "File servers opened by a person (FTP, SFTP, SCP) with files from devices; compare configuration backups; hub summary and Open tools; export and import of machine copies."
     }
   ]
 }
