@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.27.12",
-      "tag": "v0.27.12",
-      "date": "2026-12-20",
-      "min_from": "0.27.7",
-      "manual_steps": [],
-      "notes": "The hub's Units banner answers (up to date or a newer version, what runs where, a check button that shows it works) and a unit that is behind gets Update to X. The unit can also recognise its own ways out (cable, Wi-Fi, phone over USB, LTE modem), read only: the first step of the first-connection work."
-    },
-    {
       "version": "0.28.0",
       "tag": "v0.28.0",
       "date": "2026-12-20",
@@ -101,9 +93,19 @@
       "date": "2026-12-22",
       "min_from": "0.35.0",
       "manual_steps": [
-        "On a unit with test machines, run 'bash machines.sh up' in the unit folder once so the machine service takes this version."
+        "On a unit with test machines, run 'sudo bash machines.sh up' in the unit folder once so the machine service takes this version."
       ],
       "notes": "New Tools page: the engineer's tools (ping, trace, DNS, ports, web, neighbours and more) run inside a test machine from the browser, through the machine's agent; nothing is opened in the machine."
+    },
+    {
+      "version": "0.37.0",
+      "tag": "v0.37.0",
+      "date": "2026-12-22",
+      "min_from": "0.36.0",
+      "manual_steps": [
+        "On a unit with test machines, run 'sudo bash machines.sh up' in the unit folder once so the machine service takes this version."
+      ],
+      "notes": "Tools page: an administrator can put the tools into a test machine made before they were added, through its agent; tool texts say 'this computer'; an administrator can allow the lookups that reach outside private networks."
     }
   ]
 }
