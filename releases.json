@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.27.9",
-      "tag": "v0.27.9",
-      "date": "2026-12-19",
-      "min_from": "0.27.7",
-      "manual_steps": [],
-      "notes": "A hub that checks for releases is no longer told an old catalog by a file host's cache; the terminal of a console fits the visible page; one command publishes a release (maintainers)."
-    },
-    {
       "version": "0.27.10",
       "tag": "v0.27.10",
       "date": "2026-12-19",
@@ -100,6 +92,16 @@
       "min_from": "0.30.0",
       "manual_steps": [],
       "notes": "The unit's paths are now the ways out a person approved (cable, Wi-Fi, phone, LTE), in an order that is data, and the hub gets the best one that works; the hub can update its units by itself inside a window once an administrator turns that on. No route is moved."
+    },
+    {
+      "version": "0.35.0",
+      "tag": "v0.35.0",
+      "date": "2026-12-22",
+      "min_from": "0.34.0",
+      "manual_steps": [
+        "On a unit installed before this version, restart the scanner once so it can test the hub: cd /opt/ash-field-unit/unit && sudo docker compose up -d --no-build netscan"
+      ],
+      "notes": "Each approved way out is now tested against the hub the unit joined: the unit shows whether the hub answers through that card, and a way whose link is up but cannot reach the hub is no longer reported as the best one. No route is moved."
     }
   ]
 }
