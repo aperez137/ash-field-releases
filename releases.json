@@ -2,16 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.41.0",
-      "tag": "v0.41.0",
-      "date": "2026-12-22",
-      "min_from": "0.40.0",
-      "manual_steps": [
-        "Only if the unit does not answer on TCP after the update: in the unit folder run 'sudo docker compose up -d unit unit-net portal' once (the TCP syslog port is a new published port; a person at the unit)."
-      ],
-      "notes": "Syslog over TCP (line and length-prefixed messages, limits per connection); the TFTP record names the SHA-256 of the file a device loaded."
-    },
-    {
       "version": "0.42.0",
       "tag": "v0.42.0",
       "date": "2026-12-22",
@@ -100,6 +90,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Factory machine built from the Machines screen; cleaning of old program images, base downloads and half downloads."
+    },
+    {
+      "version": "0.47.1",
+      "tag": "v0.47.1",
+      "date": "2026-12-22",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "An update restarts the network scanner too."
     }
   ]
 }
