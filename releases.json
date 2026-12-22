@@ -2,16 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.30.0",
-      "tag": "v0.30.0",
-      "date": "2026-12-20",
-      "min_from": "0.27.7",
-      "manual_steps": [
-        "On a unit installed before this version, start the scanner once: cd /opt/ash-field-unit/unit && sudo docker compose up -d --no-build netscan"
-      ],
-      "notes": "Network paths lists the ways out the computer really has (cable, Wi-Fi, phone, LTE modem) and an administrator can approve each one; nothing moves a route yet. The unit's web pages (Network paths, Test machines) also tell the engineer which command to use on the unit, with examples (from 0.29.3, which was never published on its own)."
-    },
-    {
       "version": "0.31.0",
       "tag": "v0.31.0",
       "date": "2026-12-20",
@@ -110,6 +100,14 @@
         "Only if devices cannot reach the file servers after the update: in the unit folder run 'sudo docker compose up -d unit unit-net portal' once (FTP 21, passive 30000-30009 and SFTP/SCP 2222 are new published ports; a person at the unit)."
       ],
       "notes": "File servers opened by a person (FTP, SFTP, SCP) with files from devices; compare configuration backups; hub summary and Open tools; export and import of machine copies."
+    },
+    {
+      "version": "0.42.1",
+      "tag": "v0.42.1",
+      "date": "2026-12-22",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Fix: the file servers' one-time password stays visible while the page is redrawn by another action."
     }
   ]
 }
