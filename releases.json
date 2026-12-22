@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.34.0",
-      "tag": "v0.34.0",
-      "date": "2026-12-20",
-      "min_from": "0.30.0",
-      "manual_steps": [],
-      "notes": "The unit's paths are now the ways out a person approved (cable, Wi-Fi, phone, LTE), in an order that is data, and the hub gets the best one that works; the hub can update its units by itself inside a window once an administrator turns that on. No route is moved."
-    },
-    {
       "version": "0.35.0",
       "tag": "v0.35.0",
       "date": "2026-12-22",
@@ -108,6 +100,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "The hub serves the signed installer: one line on a new computer downloads the newest signed package, checks it, installs and joins with a join code; the unit's name is given at install."
+    },
+    {
+      "version": "0.43.1",
+      "tag": "v0.43.1",
+      "date": "2026-12-22",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Fix: the unit name given at install reaches the hub. The installer can make the first administrator with a random per-unit password shown once."
     }
   ]
 }
