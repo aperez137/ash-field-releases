@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.28.1",
-      "tag": "v0.28.1",
-      "date": "2026-12-20",
-      "min_from": "0.27.7",
-      "manual_steps": [],
-      "notes": "Pressing Check while a look is already running no longer leaves a red 'a check is already running' message: the second ask joins the look in progress."
-    },
-    {
       "version": "0.29.0",
       "tag": "v0.29.0",
       "date": "2026-12-20",
@@ -106,6 +98,14 @@
       "min_from": "0.37.0",
       "manual_steps": [],
       "notes": "Telemetry page: filter the syslog by device, level, kind, time and words, see which devices sent and how many, and download what the filters show as a text file; the page says how long events are kept."
+    },
+    {
+      "version": "0.39.0",
+      "tag": "v0.39.0",
+      "date": "2026-12-22",
+      "min_from": "0.38.0",
+      "manual_steps": [],
+      "notes": "Settings: an administrator sets how many days the unit keeps console records, syslog, events, the audit record and configuration backups (1 to 365, default 15), from the page instead of the environment."
     }
   ]
 }
