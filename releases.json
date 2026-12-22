@@ -2,16 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.35.0",
-      "tag": "v0.35.0",
-      "date": "2026-12-22",
-      "min_from": "0.34.0",
-      "manual_steps": [
-        "On a unit installed before this version, restart the scanner once so it can test the hub: cd /opt/ash-field-unit/unit && sudo docker compose up -d --no-build netscan"
-      ],
-      "notes": "Each approved way out is now tested against the hub the unit joined: the unit shows whether the hub answers through that card, and a way whose link is up but cannot reach the hub is no longer reported as the best one. No route is moved."
-    },
-    {
       "version": "0.36.0",
       "tag": "v0.36.0",
       "date": "2026-12-22",
@@ -108,6 +98,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Fix: the unit name given at install reaches the hub. The installer can make the first administrator with a random per-unit password shown once."
+    },
+    {
+      "version": "0.43.2",
+      "tag": "v0.43.2",
+      "date": "2026-12-22",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "The installer also gives the computer the unit's name as its host name."
     }
   ]
 }
