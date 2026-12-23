@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.46.0",
-      "tag": "v0.46.0",
-      "date": "2026-12-22",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Unit name editable from Settings; optional engineer station (install.sh --desktop)."
-    },
-    {
       "version": "0.46.1",
       "tag": "v0.46.1",
       "date": "2026-12-22",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Build progress stays open; only the newest factory image is offered; older images are listed with what keeps them and go by themselves."
+    },
+    {
+      "version": "0.48.7",
+      "tag": "v0.48.7",
+      "date": "2026-12-23",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Discard the copies of a deleted machine at once; a finished build shows the result instead of the install log."
     }
   ]
 }
