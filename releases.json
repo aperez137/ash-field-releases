@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.46.1",
-      "tag": "v0.46.1",
-      "date": "2026-12-22",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Image downloads for test machines retry and resume after a dropped connection."
-    },
-    {
       "version": "0.47.0",
       "tag": "v0.47.0",
       "date": "2026-12-22",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Discard the copies of a deleted machine at once; a finished build shows the result instead of the install log."
+    },
+    {
+      "version": "0.48.8",
+      "tag": "v0.48.8",
+      "date": "2026-12-23",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Desktop machines: named buttons for new terminals, browsers, network tools and remote desktop; a fuller menu; a darker, more professional look. Needs a newer factory image."
     }
   ]
 }
