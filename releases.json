@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.48.0",
-      "tag": "v0.48.0",
-      "date": "2026-12-22",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Test machines as a desktop or a terminal, editable size, a bar and menu on the desktop, a remote desktop client, and the factory image renewed from the screen."
-    },
-    {
       "version": "0.48.1",
       "tag": "v0.48.1",
       "date": "2026-12-22",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "The web browser of a desktop machine opens on a chosen page (FU_BROWSER_HOME, default https://3av.us/) without welcome tabs."
+    },
+    {
+      "version": "0.49.3",
+      "tag": "v0.49.3",
+      "date": "2026-12-23",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Test connection from the unit to its hub; offline units say what to check; remote access switch in Hub link; servers on this unit shown in Tools; restore.sh and a boot service bring the services up together."
     }
   ]
 }
