@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.43.1",
-      "tag": "v0.43.1",
-      "date": "2026-12-22",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Fix: the unit name given at install reaches the hub. The installer can make the first administrator with a random per-unit password shown once."
-    },
-    {
       "version": "0.43.2",
       "tag": "v0.43.2",
       "date": "2026-12-22",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Unit and machine resources in the desktop bar, a panel and each machine; the factory machine is made from the normal Create form."
+    },
+    {
+      "version": "0.48.3",
+      "tag": "v0.48.3",
+      "date": "2026-12-22",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Errors on Test machines stay on screen; the memory refusal says how much is left."
     }
   ]
 }
