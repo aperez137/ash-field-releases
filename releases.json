@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.42.1",
-      "tag": "v0.42.1",
-      "date": "2026-12-22",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Fix: the file servers' one-time password stays visible while the page is redrawn by another action."
-    },
-    {
       "version": "0.42.2",
       "tag": "v0.42.2",
       "date": "2026-12-22",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "The factory machine no longer takes a place from the other test machines."
+    },
+    {
+      "version": "0.48.0",
+      "tag": "v0.48.0",
+      "date": "2026-12-22",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Test machines as a desktop or a terminal, editable size, a bar and menu on the desktop, a remote desktop client, and the factory image renewed from the screen."
     }
   ]
 }
