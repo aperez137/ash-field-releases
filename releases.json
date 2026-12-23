@@ -2,16 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.42.0",
-      "tag": "v0.42.0",
-      "date": "2026-12-22",
-      "min_from": "0.41.0",
-      "manual_steps": [
-        "Only if devices cannot reach the file servers after the update: in the unit folder run 'sudo docker compose up -d unit unit-net portal' once (FTP 21, passive 30000-30009 and SFTP/SCP 2222 are new published ports; a person at the unit)."
-      ],
-      "notes": "File servers opened by a person (FTP, SFTP, SCP) with files from devices; compare configuration backups; hub summary and Open tools; export and import of machine copies."
-    },
-    {
       "version": "0.42.1",
       "tag": "v0.42.1",
       "date": "2026-12-22",
@@ -98,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "An update restarts the network scanner too."
+    },
+    {
+      "version": "0.47.2",
+      "tag": "v0.47.2",
+      "date": "2026-12-22",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "The factory machine no longer takes a place from the other test machines."
     }
   ]
 }
