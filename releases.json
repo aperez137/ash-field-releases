@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.42.2",
-      "tag": "v0.42.2",
-      "date": "2026-12-22",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Fix: scp to the unit no longer ends in 'fsetstat: Permission denied' after the file arrived."
-    },
-    {
       "version": "0.43.0",
       "tag": "v0.43.0",
       "date": "2026-12-22",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Test machines as a desktop or a terminal, editable size, a bar and menu on the desktop, a remote desktop client, and the factory image renewed from the screen."
+    },
+    {
+      "version": "0.48.1",
+      "tag": "v0.48.1",
+      "date": "2026-12-22",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Up to 16 test machines of either kind; any machine, the factory machine included, can be deleted and recovered for 30 days."
     }
   ]
 }
