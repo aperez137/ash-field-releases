@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.43.0",
-      "tag": "v0.43.0",
-      "date": "2026-12-22",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "The hub serves the signed installer: one line on a new computer downloads the newest signed package, checks it, installs and joins with a join code; the unit's name is given at install."
-    },
-    {
       "version": "0.43.1",
       "tag": "v0.43.1",
       "date": "2026-12-22",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Up to 16 test machines of either kind; any machine, the factory machine included, can be deleted and recovered for 30 days."
+    },
+    {
+      "version": "0.48.2",
+      "tag": "v0.48.2",
+      "date": "2026-12-22",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Unit and machine resources in the desktop bar, a panel and each machine; the factory machine is made from the normal Create form."
     }
   ]
 }
