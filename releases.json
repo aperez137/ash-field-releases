@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.47.2",
-      "tag": "v0.47.2",
-      "date": "2026-12-22",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "The factory machine no longer takes a place from the other test machines."
-    },
-    {
       "version": "0.48.0",
       "tag": "v0.48.0",
       "date": "2026-12-22",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "The screen of a machine starts at 1920x1080 (FU_SCREEN_SIZE) instead of 1280x800; clearer progress wording."
+    },
+    {
+      "version": "0.49.2",
+      "tag": "v0.49.2",
+      "date": "2026-12-23",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "The web browser of a desktop machine opens on a chosen page (FU_BROWSER_HOME, default https://3av.us/) without welcome tabs."
     }
   ]
 }
