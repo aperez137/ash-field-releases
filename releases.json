@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.43.2",
-      "tag": "v0.43.2",
-      "date": "2026-12-22",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "The installer also gives the computer the unit's name as its host name."
-    },
-    {
       "version": "0.44.0",
       "tag": "v0.44.0",
       "date": "2026-12-22",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Errors on Test machines stay on screen; the memory refusal says how much is left."
+    },
+    {
+      "version": "0.48.4",
+      "tag": "v0.48.4",
+      "date": "2026-12-22",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "The memory for test machines follows the computer's memory (minus a reserve) instead of stopping at 8 GB."
     }
   ]
 }
