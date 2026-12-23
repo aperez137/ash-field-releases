@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.44.0",
-      "tag": "v0.44.0",
-      "date": "2026-12-22",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "The hub holds the owner's public SSH key and the installer puts it in root's authorized keys (root by key only)."
-    },
-    {
       "version": "0.45.0",
       "tag": "v0.45.0",
       "date": "2026-12-22",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "The memory for test machines follows the computer's memory (minus a reserve) instead of stopping at 8 GB."
+    },
+    {
+      "version": "0.48.5",
+      "tag": "v0.48.5",
+      "date": "2026-12-22",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "The factory image box stays when the factory machine is deleted."
     }
   ]
 }
