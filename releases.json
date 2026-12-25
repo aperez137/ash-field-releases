@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.50.0",
-      "tag": "v0.50.0",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "The serial speed finder tries more settings, works with the console open and names the equipment family; the installer sets up the test-machine VLANs by itself."
-    },
-    {
       "version": "0.50.1",
       "tag": "v0.50.1",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Several ping panels can stay open side by side; the Internet column of the machines fills 15 seconds after the unit starts."
+    },
+    {
+      "version": "0.50.12",
+      "tag": "v0.50.12",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Connected people are counted by sessions, lit when there is more than one, and each session shows the address it comes from."
     }
   ]
 }
