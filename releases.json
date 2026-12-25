@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.48.7",
-      "tag": "v0.48.7",
-      "date": "2026-12-23",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Discard the copies of a deleted machine at once; a finished build shows the result instead of the install log."
-    },
-    {
       "version": "0.48.8",
       "tag": "v0.48.8",
       "date": "2026-12-23",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Several engineers can work on the same console or the same machine screen at once; Take over is gone because it is no longer needed."
+    },
+    {
+      "version": "0.50.0",
+      "tag": "v0.50.0",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "The serial speed finder tries more settings, works with the console open and names the equipment family; the installer sets up the test-machine VLANs by itself."
     }
   ]
 }
