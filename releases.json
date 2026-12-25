@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.49.5",
-      "tag": "v0.49.5",
-      "date": "2026-12-23",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "VLANs on a unit with one wired card documented, and the Not set up text says what to do."
-    },
-    {
       "version": "0.49.6",
       "tag": "v0.49.6",
       "date": "2026-12-23",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "The work bar floats instead of pushing the page; test machine passwords are easy to read and type."
+    },
+    {
+      "version": "0.50.7",
+      "tag": "v0.50.7",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Password button on every test machine (see it, set a new one); Enter copies selected text in the console; tidier size window."
     }
   ]
 }
