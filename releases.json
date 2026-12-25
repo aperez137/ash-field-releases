@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.49.9",
-      "tag": "v0.49.9",
-      "date": "2026-12-23",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Several engineers can work on the same console or the same machine screen at once; Take over is gone because it is no longer needed."
-    },
-    {
       "version": "0.50.0",
       "tag": "v0.50.0",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "A Syslog page of its own: several devices at once, live, with classes, what repeats, a test message and a file ready for analysis."
+    },
+    {
+      "version": "0.50.11",
+      "tag": "v0.50.11",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Several ping panels can stay open side by side; the Internet column of the machines fills 15 seconds after the unit starts."
     }
   ]
 }
