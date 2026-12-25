@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.49.3",
-      "tag": "v0.49.3",
-      "date": "2026-12-23",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Test connection from the unit to its hub; offline units say what to check; remote access switch in Hub link; servers on this unit shown in Tools; restore.sh and a boot service bring the services up together."
-    },
-    {
       "version": "0.49.4",
       "tag": "v0.49.4",
       "date": "2026-12-23",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "The terminal no longer types its own answers (cursor position) into the console: no more ^[[51;1R at the login prompt."
+    },
+    {
+      "version": "0.50.5",
+      "tag": "v0.50.5",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "The console of a test machine says to sign in as tester and what to do if the password is lost."
     }
   ]
 }
