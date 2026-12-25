@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.48.6",
-      "tag": "v0.48.6",
-      "date": "2026-12-22",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Build progress stays open; only the newest factory image is offered; older images are listed with what keeps them and go by themselves."
-    },
-    {
       "version": "0.48.7",
       "tag": "v0.48.7",
       "date": "2026-12-23",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "A console or screen already open in another session says who has it and offers Take over, instead of a black box; a stopped machine says so and offers Start; the page says when the unit stops answering."
+    },
+    {
+      "version": "0.49.9",
+      "tag": "v0.49.9",
+      "date": "2026-12-23",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Several engineers can work on the same console or the same machine screen at once; Take over is gone because it is no longer needed."
     }
   ]
 }
