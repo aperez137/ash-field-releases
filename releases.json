@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.49.4",
-      "tag": "v0.49.4",
-      "date": "2026-12-23",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Test connection result stays on screen; no stale update banner; Update all for one or more units; syslog how-to in Telemetry; Tools and Recovery share one menu entry."
-    },
-    {
       "version": "0.49.5",
       "tag": "v0.49.5",
       "date": "2026-12-23",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "The console of a test machine says to sign in as tester and what to do if the password is lost."
+    },
+    {
+      "version": "0.50.6",
+      "tag": "v0.50.6",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "The work bar floats instead of pushing the page; test machine passwords are easy to read and type."
     }
   ]
 }
