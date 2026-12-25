@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.49.0",
-      "tag": "v0.49.0",
-      "date": "2026-12-23",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "A progress bar with stages and time left for the factory build and for making, starting and resetting machines; the Resources window no longer flickers; a sharper screen in the browser."
-    },
-    {
       "version": "0.49.1",
       "tag": "v0.49.1",
       "date": "2026-12-23",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "The 3AV logo is the product mark on the unit, the hub, the maker console and the setup page."
+    },
+    {
+      "version": "0.50.2",
+      "tag": "v0.50.2",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "ASH tab icon and menu mark back (3AV only in About); the tab icon turns grey when the unit does not answer; the console looks and colours like the ASH SSH terminal."
     }
   ]
 }
