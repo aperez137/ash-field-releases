@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.49.6",
-      "tag": "v0.49.6",
-      "date": "2026-12-23",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Load many VLANs at once from pasted spreadsheet cells, a text list or a .csv file."
-    },
-    {
       "version": "0.49.7",
       "tag": "v0.49.7",
       "date": "2026-12-23",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Password button on every test machine (see it, set a new one); Enter copies selected text in the console; tidier size window."
+    },
+    {
+      "version": "0.50.8",
+      "tag": "v0.50.8",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "A new test machine prints when its first start is over and keeps the console quiet while it starts; the login refusal during the first start explained."
     }
   ]
 }
