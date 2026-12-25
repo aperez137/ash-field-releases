@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.49.2",
-      "tag": "v0.49.2",
-      "date": "2026-12-23",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "The web browser of a desktop machine opens on a chosen page (FU_BROWSER_HOME, default https://3av.us/) without welcome tabs."
-    },
-    {
       "version": "0.49.3",
       "tag": "v0.49.3",
       "date": "2026-12-23",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "A confirmation window is not opened twice (Update all no longer asks twice)."
+    },
+    {
+      "version": "0.50.4",
+      "tag": "v0.50.4",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "The terminal no longer types its own answers (cursor position) into the console: no more ^[[51;1R at the login prompt."
     }
   ]
 }
