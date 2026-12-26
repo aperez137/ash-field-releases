@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.57.1",
-      "tag": "v0.57.1",
-      "date": "2026-12-26",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Validate VLANs: a reference machine tested in both directions and the path between machines told in words. The unit restarts and the test machines stop on update."
-    },
-    {
       "version": "0.57.2",
       "tag": "v0.57.2",
       "date": "2026-12-26",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Consoles and screens shared by several people: hand over, cancel a request, and the administrator switches between one writer and everybody. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.63.0",
+      "tag": "v0.63.0",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Help button on every screen, OS-updates host side shipped under deploy/os-updates, and groups of units at the hub. The unit restarts and the test machines stop on update."
     }
   ]
 }
