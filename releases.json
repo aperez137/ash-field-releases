@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.56.1",
-      "tag": "v0.56.1",
-      "date": "2026-12-26",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Hub: the Data path page explains itself, says in words whether it works, lists each unit with Open and Close, and folds the technical settings."
-    },
-    {
       "version": "0.57.0",
       "tag": "v0.57.0",
       "date": "2026-12-26",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Every tool and every whole-machine screen says what to fill in, with examples that work on any network; Continuity no longer fails the test NAT. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.62.1",
+      "tag": "v0.62.1",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Full check of a VLAN names the layer it could not check and offers Allow and run; one button updates the tools of every open window. The unit restarts and the test machines stop on update."
     }
   ]
 }
