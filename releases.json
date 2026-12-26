@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.50.10",
-      "tag": "v0.50.10",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "A Syslog page of its own: several devices at once, live, with classes, what repeats, a test message and a file ready for analysis."
-    },
-    {
       "version": "0.50.11",
       "tag": "v0.50.11",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Eight new analysis tools: Where is the problem (layer by layer), loss and delay per router, compare DNS servers, certificate check, clock check, DHCP servers, why a web page is slow, test syslog message. Fixed: the hub came up blank (and About empty) after a reload."
+    },
+    {
+      "version": "0.54.1",
+      "tag": "v0.54.1",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Tools page redrawn: one place to choose a tool (grouped tiles), run card always in view. Hub Releases page in the same two-column layout."
     }
   ]
 }
