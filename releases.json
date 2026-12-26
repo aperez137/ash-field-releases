@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.50.8",
-      "tag": "v0.50.8",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "A new test machine prints when its first start is over and keeps the console quiet while it starts; the login refusal during the first start explained."
-    },
-    {
       "version": "0.50.9",
       "tag": "v0.50.9",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Events and Syslog explained: Events no longer repeats the syslog port; each page says what it is for and links to the other."
+    },
+    {
+      "version": "0.53.2",
+      "tag": "v0.53.2",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Tools page without dead space: compact form with the list of tools beside it, one click picks a tool and fills its example."
     }
   ]
 }
