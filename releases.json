@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.55.1",
-      "tag": "v0.55.1",
-      "date": "2026-12-26",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Fix: the pages that share the two-frame layout (Releases, Add a unit, Hub link, My account) went back to their normal width; the movable bar belongs only to Tools."
-    },
-    {
       "version": "0.55.2",
       "tag": "v0.55.2",
       "date": "2026-12-26",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Tool examples use common public destinations (8.8.8.8, www.google.com); the MTU of the path example no longer points at unreachable documentation addresses. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.59.0",
+      "tag": "v0.59.0",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Install missing programs from a window, one destination for every window, one-press tools, Wi-Fi channel viewer and Wi-Fi as a way out (simulated radio, not verified on real radio). The unit restarts and the test machines stop on update."
     }
   ]
 }
