@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.54.4",
-      "tag": "v0.54.4",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Test machines: Connected column (click for who, from where, since when) and tick boxes to show or hide columns. Fixed: an empty answer from a machine with older tools now explains it and offers the update. Users page: matrix of what each role can do. Administrator runs update older machine tools first."
-    },
-    {
       "version": "0.54.5",
       "tag": "v0.54.5",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Tools: cards with a question, badges and a lock in English and Spanish; verdict first; authorised destinations; Validate VLANs against a profile with a matrix and a wall; cross tests; continuity, history, reports; Tools version column and update in Test machines. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.56.1",
+      "tag": "v0.56.1",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Hub: the Data path page explains itself, says in words whether it works, lists each unit with Open and Close, and folds the technical settings."
     }
   ]
 }
