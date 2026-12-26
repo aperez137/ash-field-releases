@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.50.3",
-      "tag": "v0.50.3",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "A confirmation window is not opened twice (Update all no longer asks twice)."
-    },
-    {
       "version": "0.50.4",
       "tag": "v0.50.4",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Tools: who is on the network, port check and neighbours are shown as sortable tables with coloured states, with the text one click away."
+    },
+    {
+      "version": "0.51.2",
+      "tag": "v0.51.2",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Console connections list (who, address, since, for how long), clearer Start and new Stop buttons for many machines, and a rebuilt Recovery page."
     }
   ]
 }
