@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.50.2",
-      "tag": "v0.50.2",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "ASH tab icon and menu mark back (3AV only in About); the tab icon turns grey when the unit does not answer; the console looks and colours like the ASH SSH terminal."
-    },
-    {
       "version": "0.50.3",
       "tag": "v0.50.3",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Tools: run one tool on several machines at once, each answer in its own floating tile (grid, columns, cascade), coloured output and a view of what differs between tiles."
+    },
+    {
+      "version": "0.51.1",
+      "tag": "v0.51.1",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Tools: who is on the network, port check and neighbours are shown as sortable tables with coloured states, with the text one click away."
     }
   ]
 }
