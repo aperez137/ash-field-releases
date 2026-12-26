@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.54.0",
-      "tag": "v0.54.0",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Eight new analysis tools: Where is the problem (layer by layer), loss and delay per router, compare DNS servers, certificate check, clock check, DHCP servers, why a web page is slow, test syslog message. Fixed: the hub came up blank (and About empty) after a reload."
-    },
-    {
       "version": "0.54.1",
       "tag": "v0.54.1",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Fix: the pages that share the two-frame layout (Releases, Add a unit, Hub link, My account) went back to their normal width; the movable bar belongs only to Tools."
+    },
+    {
+      "version": "0.55.2",
+      "tag": "v0.55.2",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Hub Releases: the answer first (a status banner: up to date or what is available), then the numbers, then the history of every release with this hub marked."
     }
   ]
 }
