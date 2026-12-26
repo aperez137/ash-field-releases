@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.55.0",
-      "tag": "v0.55.0",
-      "date": "2026-12-26",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Tools: a movable bar between the tools and the run card. Network paths: a Wi-Fi viewer (networks in range, on request, administrators and operators)."
-    },
-    {
       "version": "0.55.1",
       "tag": "v0.55.1",
       "date": "2026-12-26",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Self-test explains a missing program, shows its answer in one matrix screen; every window shows machine, VLAN, address, mask and gateway; Validate VLANs profile can be built from the machines. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.58.2",
+      "tag": "v0.58.2",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Tool examples use common public destinations (8.8.8.8, www.google.com); the MTU of the path example no longer points at unreachable documentation addresses. The unit restarts and the test machines stop on update."
     }
   ]
 }
