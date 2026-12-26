@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.54.9",
-      "tag": "v0.54.9",
-      "date": "2026-12-26",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Tools: the Run on box is one framed box with a count and real All / None buttons; the checks across every machine have their own heading."
-    },
-    {
       "version": "0.55.0",
       "tag": "v0.55.0",
       "date": "2026-12-26",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Fix: the tools accept the no-value word, so the Self-test, Validate VLANs and Continuity run on real machines. English and Spanish across the whole product, dark result windows, Self-test in two frames. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.58.1",
+      "tag": "v0.58.1",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Self-test explains a missing program, shows its answer in one matrix screen; every window shows machine, VLAN, address, mask and gateway; Validate VLANs profile can be built from the machines. The unit restarts and the test machines stop on update."
     }
   ]
 }
