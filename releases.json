@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.50.1",
-      "tag": "v0.50.1",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "The 3AV logo is the product mark on the unit, the hub, the maker console and the setup page."
-    },
-    {
       "version": "0.50.2",
       "tag": "v0.50.2",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Connected people are counted by sessions, lit when there is more than one, and each session shows the address it comes from."
+    },
+    {
+      "version": "0.51.0",
+      "tag": "v0.51.0",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Tools: run one tool on several machines at once, each answer in its own floating tile (grid, columns, cascade), coloured output and a view of what differs between tiles."
     }
   ]
 }
