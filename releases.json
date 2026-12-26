@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.52.1",
-      "tag": "v0.52.1",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Hub: the Releases page no longer goes blank after Update, and is redesigned with status cards, folded news and folded settings; every page now shows a message and retries instead of staying empty."
-    },
-    {
       "version": "0.53.0",
       "tag": "v0.53.0",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "My account: everybody changes their own password; one button language everywhere; tools release of each machine shown and updated only where older."
+    },
+    {
+      "version": "0.54.8",
+      "tag": "v0.54.8",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Buttons: the main action of every box is filled (Download, Resume updates, Check for new versions), Revoke is red, row buttons are small; a light on every ping window; every tool run opens in a floating window; shared consoles show who is typing."
     }
   ]
 }
