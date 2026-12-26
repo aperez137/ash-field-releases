@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.50.4",
-      "tag": "v0.50.4",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "The terminal no longer types its own answers (cursor position) into the console: no more ^[[51;1R at the login prompt."
-    },
-    {
       "version": "0.50.5",
       "tag": "v0.50.5",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Console connections list (who, address, since, for how long), clearer Start and new Stop buttons for many machines, and a rebuilt Recovery page."
+    },
+    {
+      "version": "0.52.0",
+      "tag": "v0.52.0",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Tools redesigned with tabs (Run tools, Syslog, Recovery); one Run on several machines makes a wall of windows that start by themselves; Telemetry renamed Events."
     }
   ]
 }
