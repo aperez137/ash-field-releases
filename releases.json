@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.52.0",
-      "tag": "v0.52.0",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Tools redesigned with tabs (Run tools, Syslog, Recovery); one Run on several machines makes a wall of windows that start by themselves; Telemetry renamed Events."
-    },
-    {
       "version": "0.52.1",
       "tag": "v0.52.1",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Roles: the operator does all the technical work, Monitoring watches only (read-only consoles), a power cycle is never approved by who asked; the roles matrix updated; example chips fill the box; update the tools in every machine."
+    },
+    {
+      "version": "0.54.7",
+      "tag": "v0.54.7",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "My account: everybody changes their own password; one button language everywhere; tools release of each machine shown and updated only where older."
     }
   ]
 }
