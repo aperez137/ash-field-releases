@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.54.8",
-      "tag": "v0.54.8",
-      "date": "2026-12-26",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Buttons: the main action of every box is filled (Download, Resume updates, Check for new versions), Revoke is red, row buttons are small; a light on every ping window; every tool run opens in a floating window; shared consoles show who is typing."
-    },
-    {
       "version": "0.54.9",
       "tag": "v0.54.9",
       "date": "2026-12-26",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Self-test: copy a summary for the chat; the tools update points to it. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.58.0",
+      "tag": "v0.58.0",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Fix: the tools accept the no-value word, so the Self-test, Validate VLANs and Continuity run on real machines. English and Spanish across the whole product, dark result windows, Self-test in two frames. The unit restarts and the test machines stop on update."
     }
   ]
 }
