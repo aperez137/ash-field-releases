@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.50.12",
-      "tag": "v0.50.12",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Connected people are counted by sessions, lit when there is more than one, and each session shows the address it comes from."
-    },
-    {
       "version": "0.51.0",
       "tag": "v0.51.0",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Add a unit and Hub link pages in the same two-column layout as Tools and Releases."
+    },
+    {
+      "version": "0.54.3",
+      "tag": "v0.54.3",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Connected-now window as a table with headings, one line per browser."
     }
   ]
 }
