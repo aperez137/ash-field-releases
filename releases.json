@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.54.6",
-      "tag": "v0.54.6",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Roles: the operator does all the technical work, Monitoring watches only (read-only consoles), a power cycle is never approved by who asked; the roles matrix updated; example chips fill the box; update the tools in every machine."
-    },
-    {
       "version": "0.54.7",
       "tag": "v0.54.7",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Tools: robust update of the tools in the machines, clear errors, fitted windows, real DNS, MTU of the path, self-test, comparison with the expected profile. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.57.1",
+      "tag": "v0.57.1",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Validate VLANs: a reference machine tested in both directions and the path between machines told in words. The unit restarts and the test machines stop on update."
     }
   ]
 }
