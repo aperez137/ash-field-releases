@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.55.4",
-      "tag": "v0.55.4",
-      "date": "2026-12-26",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Every page with two frames (Tools, Releases, Add a unit, Hub link, My account) has the movable bar and the same default width; one width for all, remembered in the browser."
-    },
-    {
       "version": "0.56.0",
       "tag": "v0.56.0",
       "date": "2026-12-26",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Single writer control on shared consoles and screens, one-screen Validate VLANs with a profile form, self-test after tools update, hub handshake and version badges, more Spanish. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.61.0",
+      "tag": "v0.61.0",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "One window per tool, packet capture with .pcap download, Logs page, optional OS updates card, fleet hold and target at the hub. The unit restarts and the test machines stop on update."
     }
   ]
 }
