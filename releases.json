@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.54.5",
-      "tag": "v0.54.5",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Tools: Check every machine, one table with the first failing layer of each machine (every VLAN at a glance)."
-    },
-    {
       "version": "0.54.6",
       "tag": "v0.54.6",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Hub: the Data path page explains itself, says in words whether it works, lists each unit with Open and Close, and folds the technical settings."
+    },
+    {
+      "version": "0.57.0",
+      "tag": "v0.57.0",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Tools: robust update of the tools in the machines, clear errors, fitted windows, real DNS, MTU of the path, self-test, comparison with the expected profile. The unit restarts and the test machines stop on update."
     }
   ]
 }
