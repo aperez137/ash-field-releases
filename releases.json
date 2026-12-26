@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.50.7",
-      "tag": "v0.50.7",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Password button on every test machine (see it, set a new one); Enter copies selected text in the console; tidier size window."
-    },
-    {
       "version": "0.50.8",
       "tag": "v0.50.8",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "New tool: Packet capture. It listens on a machine's card for some seconds, with ready filters (ARP, DHCP, LLDP, STP, syslog, TFTP...), shows VLAN tags and lists the packets in a table."
+    },
+    {
+      "version": "0.53.1",
+      "tag": "v0.53.1",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Events and Syslog explained: Events no longer repeats the syslog port; each page says what it is for and links to the other."
     }
   ]
 }
