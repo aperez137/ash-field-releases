@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.50.9",
-      "tag": "v0.50.9",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Shows who is connected to the unit and who is in each console; every test machine says who made it. Each engineer signs in with an account of their own."
-    },
-    {
       "version": "0.50.10",
       "tag": "v0.50.10",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Tools page without dead space: compact form with the list of tools beside it, one click picks a tool and fills its example."
+    },
+    {
+      "version": "0.54.0",
+      "tag": "v0.54.0",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Eight new analysis tools: Where is the problem (layer by layer), loss and delay per router, compare DNS servers, certificate check, clock check, DHCP servers, why a web page is slow, test syslog message. Fixed: the hub came up blank (and About empty) after a reload."
     }
   ]
 }
