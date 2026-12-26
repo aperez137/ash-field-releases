@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.54.2",
-      "tag": "v0.54.2",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Add a unit and Hub link pages in the same two-column layout as Tools and Releases."
-    },
-    {
       "version": "0.54.3",
       "tag": "v0.54.3",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Tools: the wall of windows can be folded: a Minimize all / Restore all button in the bar and a minimize button in each window."
+    },
+    {
+      "version": "0.55.4",
+      "tag": "v0.55.4",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Every page with two frames (Tools, Releases, Add a unit, Hub link, My account) has the movable bar and the same default width; one width for all, remembered in the browser."
     }
   ]
 }
