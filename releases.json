@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.54.1",
-      "tag": "v0.54.1",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Tools page redrawn: one place to choose a tool (grouped tiles), run card always in view. Hub Releases page in the same two-column layout."
-    },
-    {
       "version": "0.54.2",
       "tag": "v0.54.2",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Hub Releases: the answer first (a status banner: up to date or what is available), then the numbers, then the history of every release with this hub marked."
+    },
+    {
+      "version": "0.55.3",
+      "tag": "v0.55.3",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Tools: the wall of windows can be folded: a Minimize all / Restore all button in the bar and a minimize button in each window."
     }
   ]
 }
