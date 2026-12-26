@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.55.2",
-      "tag": "v0.55.2",
-      "date": "2026-12-26",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Hub Releases: the answer first (a status banner: up to date or what is available), then the numbers, then the history of every release with this hub marked."
-    },
-    {
       "version": "0.55.3",
       "tag": "v0.55.3",
       "date": "2026-12-26",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Install missing programs from a window, one destination for every window, one-press tools, Wi-Fi channel viewer and Wi-Fi as a way out (simulated radio, not verified on real radio). The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.59.1",
+      "tag": "v0.59.1",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Slimmer Tools panel; Validate VLANs offers a button for each failure and checks DHCP. The unit restarts and the test machines stop on update."
     }
   ]
 }
