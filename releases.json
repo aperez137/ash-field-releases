@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.53.0",
-      "tag": "v0.53.0",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "New tool: Packet capture. It listens on a machine's card for some seconds, with ready filters (ARP, DHCP, LLDP, STP, syslog, TFTP...), shows VLAN tags and lists the packets in a table."
-    },
-    {
       "version": "0.53.1",
       "tag": "v0.53.1",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Buttons: the main action of every box is filled (Download, Resume updates, Check for new versions), Revoke is red, row buttons are small; a light on every ping window; every tool run opens in a floating window; shared consoles show who is typing."
+    },
+    {
+      "version": "0.54.9",
+      "tag": "v0.54.9",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Tools: the Run on box is one framed box with a count and real All / None buttons; the checks across every machine have their own heading."
     }
   ]
 }
