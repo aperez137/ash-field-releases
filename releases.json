@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.54.7",
-      "tag": "v0.54.7",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "My account: everybody changes their own password; one button language everywhere; tools release of each machine shown and updated only where older."
-    },
-    {
       "version": "0.54.8",
       "tag": "v0.54.8",
       "date": "2026-12-26",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Validate VLANs: a reference machine tested in both directions and the path between machines told in words. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.57.2",
+      "tag": "v0.57.2",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Self-test: copy a summary for the chat; the tools update points to it. The unit restarts and the test machines stop on update."
     }
   ]
 }
