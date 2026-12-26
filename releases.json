@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.51.0",
-      "tag": "v0.51.0",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Tools: run one tool on several machines at once, each answer in its own floating tile (grid, columns, cascade), coloured output and a view of what differs between tiles."
-    },
-    {
       "version": "0.51.1",
       "tag": "v0.51.1",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Connected-now window as a table with headings, one line per browser."
+    },
+    {
+      "version": "0.54.4",
+      "tag": "v0.54.4",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Test machines: Connected column (click for who, from where, since when) and tick boxes to show or hide columns. Fixed: an empty answer from a machine with older tools now explains it and offers the update. Users page: matrix of what each role can do. Administrator runs update older machine tools first."
     }
   ]
 }
