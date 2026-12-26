@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.57.0",
-      "tag": "v0.57.0",
-      "date": "2026-12-26",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Tools: robust update of the tools in the machines, clear errors, fitted windows, real DNS, MTU of the path, self-test, comparison with the expected profile. The unit restarts and the test machines stop on update."
-    },
-    {
       "version": "0.57.1",
       "tag": "v0.57.1",
       "date": "2026-12-26",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Full check of a VLAN names the layer it could not check and offers Allow and run; one button updates the tools of every open window. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.62.2",
+      "tag": "v0.62.2",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Consoles and screens shared by several people: hand over, cancel a request, and the administrator switches between one writer and everybody. The unit restarts and the test machines stop on update."
     }
   ]
 }
