@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.58.0",
-      "tag": "v0.58.0",
-      "date": "2026-12-26",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Fix: the tools accept the no-value word, so the Self-test, Validate VLANs and Continuity run on real machines. English and Spanish across the whole product, dark result windows, Self-test in two frames. The unit restarts and the test machines stop on update."
-    },
-    {
       "version": "0.58.1",
       "tag": "v0.58.1",
       "date": "2026-12-26",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Fixes the hub pages that did not load after 0.63.0. Update the hub; units are not affected."
+    },
+    {
+      "version": "0.64.0",
+      "tag": "v0.64.0",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Wi-Fi channel per network (read only), approved Windows machines with port check in Settings, gateway files under deploy/rdp (not verified). The unit restarts and the test machines stop on update."
     }
   ]
 }
