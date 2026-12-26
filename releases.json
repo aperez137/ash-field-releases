@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.54.3",
-      "tag": "v0.54.3",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Connected-now window as a table with headings, one line per browser."
-    },
-    {
       "version": "0.54.4",
       "tag": "v0.54.4",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Every page with two frames (Tools, Releases, Add a unit, Hub link, My account) has the movable bar and the same default width; one width for all, remembered in the browser."
+    },
+    {
+      "version": "0.56.0",
+      "tag": "v0.56.0",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Tools: cards with a question, badges and a lock in English and Spanish; verdict first; authorised destinations; Validate VLANs against a profile with a matrix and a wall; cross tests; continuity, history, reports; Tools version column and update in Test machines. The unit restarts and the test machines stop on update."
     }
   ]
 }
