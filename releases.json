@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.56.0",
-      "tag": "v0.56.0",
-      "date": "2026-12-26",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Tools: cards with a question, badges and a lock in English and Spanish; verdict first; authorised destinations; Validate VLANs against a profile with a matrix and a wall; cross tests; continuity, history, reports; Tools version column and update in Test machines. The unit restarts and the test machines stop on update."
-    },
-    {
       "version": "0.56.1",
       "tag": "v0.56.1",
       "date": "2026-12-26",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "One window per tool, packet capture with .pcap download, Logs page, optional OS updates card, fleet hold and target at the hub. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.62.0",
+      "tag": "v0.62.0",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Every tool and every whole-machine screen says what to fill in, with examples that work on any network; Continuity no longer fails the test NAT. The unit restarts and the test machines stop on update."
     }
   ]
 }
