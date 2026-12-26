@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.51.2",
-      "tag": "v0.51.2",
-      "date": "2026-12-25",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Console connections list (who, address, since, for how long), clearer Start and new Stop buttons for many machines, and a rebuilt Recovery page."
-    },
-    {
       "version": "0.52.0",
       "tag": "v0.52.0",
       "date": "2026-12-25",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Tools: Check every machine, one table with the first failing layer of each machine (every VLAN at a glance)."
+    },
+    {
+      "version": "0.54.6",
+      "tag": "v0.54.6",
+      "date": "2026-12-25",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Roles: the operator does all the technical work, Monitoring watches only (read-only consoles), a power cycle is never approved by who asked; the roles matrix updated; example chips fill the box; update the tools in every machine."
     }
   ]
 }
