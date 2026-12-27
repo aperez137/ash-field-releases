@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.64.4",
-      "tag": "v0.64.4",
-      "date": "2026-12-26",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "The Full text fold of a tool window is readable again, boxes show their hint in Spanish, and Test machines, the top bar and the command guides are in Spanish. The unit restarts and the test machines stop on update."
-    },
-    {
       "version": "0.65.0",
       "tag": "v0.65.0",
       "date": "2026-12-27",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "VLAN sweep: a destination box for every row of the matrix (selective tests towards different addresses); help: Spanish signal tables, help for the full check, where, neighbours and MTU, new figures. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.66.5",
+      "tag": "v0.66.5",
+      "date": "2026-12-27",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Network speed card redesigned: with the box empty it measures the Internet speed (download and upload, no other machine needed); with an address it measures both directions with iperf3 (any segment, private or public) and says what to do when nothing listens; 'find' lists the machines of this network that have iperf3 listening. Big-number card view. The unit restarts and the test machines stop on update."
     }
   ]
 }
