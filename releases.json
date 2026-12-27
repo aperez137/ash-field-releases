@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.65.3",
-      "tag": "v0.65.3",
-      "date": "2026-12-27",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Sweep VLANs: retry only the failed VLANs, run all again, copy the table or save it as .csv (Excel) or .txt, and say which machine holds a VLAN that could not be tried. The unit restarts and the test machines stop on update."
-    },
-    {
       "version": "0.65.4",
       "tag": "v0.65.4",
       "date": "2026-12-27",
@@ -98,6 +90,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Modules keep what was done in them when you change page or reload: the last run of Continuity, Sweep, Validate and Self-test (running or finished), the values typed and the module that was open. Console recordings and configuration backups get selection, download and delete (administrators) with sorting, size, retention and keyboard; Events can be deleted by filter; the audit has a filter and a download; the recovery library and received files can be deleted several at once. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.66.9",
+      "tag": "v0.66.9",
+      "date": "2026-12-27",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Wi-Fi radio says why it cannot scan; packet viewer fixes; continuity says what was really measured; calm green; one update also installs missing programs; one button allows once in all windows; private and public addresses highlighted; syslog test says ARRIVED or DID NOT ARRIVE and starts with the unit's own address."
     }
   ]
 }
