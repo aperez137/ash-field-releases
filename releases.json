@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.0",
-      "tag": "v0.66.0",
-      "date": "2026-12-27",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Sweep VLANs becomes the only VLAN tool: tick VLANs and test only those towards another address, save the result as the expected values, green rows for what works. Validate VLANs and the duplicate VLAN cards are gone. More Spanish. The unit restarts and the test machines stop on update."
-    },
-    {
       "version": "0.66.1",
       "tag": "v0.66.1",
       "date": "2026-12-27",
@@ -98,6 +90,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Machines: a running machine with older tools gets the current ones by itself (no button, no command). Every \"?\" of the unit opens the same rich bilingual guide as the tools. Packet capture says what it saw (unanswered requests, who talked to whom). VLAN sweep says where it runs from and its actions (retry the failed, run all again, save, copy) sit at the top."
+    },
+    {
+      "version": "0.66.12",
+      "tag": "v0.66.12",
+      "date": "2026-12-27",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "About window: the Release card is no longer empty on the hub and the unit, and the window, footer and version are read again when it opens and every minute, with a Reload button after an update."
     }
   ]
 }
