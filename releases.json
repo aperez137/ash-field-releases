@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.64.2",
-      "tag": "v0.64.2",
-      "date": "2026-12-26",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Continuity no longer reports false cuts, Compare DNS works behind the local resolver, permission buttons always reachable, more Spanish, Wi-Fi channel map and a read-only radio agent service (NOT VERIFIED on a real card). The unit restarts and the test machines stop on update."
-    },
-    {
       "version": "0.64.3",
       "tag": "v0.64.3",
       "date": "2026-12-26",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Long help (what it is for, how to read the output, figures) for every main tool; windows never open shorter than their Run row and buttons even with an old saved size; table headers and figures in Spanish; next steps no longer point to the removed Neighbours card. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.66.3",
+      "tag": "v0.66.3",
+      "date": "2026-12-27",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Result windows: a verdict with a table shows the table right under it (MTU walk no longer hidden in a fold, identical destinations merged, readable colours, calmer verdict colours, verdict in Spanish); a window kept at a small size grows when the answer needs it; Until I stop (Ping) fixed. The unit restarts and the test machines stop on update. VLAN sweep: different destinations for some VLANs in one run; MTU of the path as cards."
     }
   ]
 }
