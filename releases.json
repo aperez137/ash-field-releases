@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.65.2",
-      "tag": "v0.65.2",
-      "date": "2026-12-27",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Test machines redraw their Tools cell after an update, a stopped sweep says how far it got, and Events, Settings, Consoles, Backups, Logs and Users are in Spanish. The unit restarts and the test machines stop on update."
-    },
-    {
       "version": "0.65.3",
       "tag": "v0.65.3",
       "date": "2026-12-27",
@@ -98,6 +90,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Continuity results are shown like the Self-test: a matrix with a row per machine (result, gateway, DNS, Internet) and, for the picked machine, a block per thing watched with its chart and cuts. The chart line is now drawn and a cut shows as a gap. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.66.8",
+      "tag": "v0.66.8",
+      "date": "2026-12-27",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Modules keep what was done in them when you change page or reload: the last run of Continuity, Sweep, Validate and Self-test (running or finished), the values typed and the module that was open. Console recordings and configuration backups get selection, download and delete (administrators) with sorting, size, retention and keyboard; Events can be deleted by filter; the audit has a filter and a download; the recovery library and received files can be deleted several at once. The unit restarts and the test machines stop on update."
     }
   ]
 }
