@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.65.5",
-      "tag": "v0.65.5",
-      "date": "2026-12-27",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Sweep VLANs gets a Profile column (address inside the expected subnet, expected gateway) when a profile is saved, also in the exports. The unit restarts and the test machines stop on update."
-    },
-    {
       "version": "0.66.0",
       "tag": "v0.66.0",
       "date": "2026-12-27",
@@ -98,6 +90,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Machines: one button resets every machine (the ticked ones, or all) onto the newest image, also machines made on the plain Debian image, so they get the tools and programs; a running machine can be stopped and reset in one step. No terminal needed on each laptop."
+    },
+    {
+      "version": "0.66.11",
+      "tag": "v0.66.11",
+      "date": "2026-12-27",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Machines: a running machine with older tools gets the current ones by itself (no button, no command). Every \"?\" of the unit opens the same rich bilingual guide as the tools. Packet capture says what it saw (unanswered requests, who talked to whom). VLAN sweep says where it runs from and its actions (retry the failed, run all again, save, copy) sit at the top."
     }
   ]
 }
