@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.64.1",
-      "tag": "v0.64.1",
-      "date": "2026-12-26",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Spanish for window titles and the window bar, skip reasons in the chosen language, and a self-test headline that counts skipped tools. The unit restarts and the test machines stop on update."
-    },
-    {
       "version": "0.64.2",
       "tag": "v0.64.2",
       "date": "2026-12-26",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Sweep table header lines up with the rows and its buttons stay at the bottom of the screen; the Power page explains itself when empty; Audit, Logs and dates follow the chosen language. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.66.2",
+      "tag": "v0.66.2",
+      "date": "2026-12-27",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Long help (what it is for, how to read the output, figures) for every main tool; windows never open shorter than their Run row and buttons even with an old saved size; table headers and figures in Spanish; next steps no longer point to the removed Neighbours card. The unit restarts and the test machines stop on update."
     }
   ]
 }
