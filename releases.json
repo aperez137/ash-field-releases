@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.62.2",
-      "tag": "v0.62.2",
-      "date": "2026-12-26",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Consoles and screens shared by several people: hand over, cancel a request, and the administrator switches between one writer and everybody. The unit restarts and the test machines stop on update."
-    },
-    {
       "version": "0.63.0",
       "tag": "v0.63.0",
       "date": "2026-12-26",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Sweep VLANs: retry only the failed VLANs, run all again, copy the table or save it as .csv (Excel) or .txt, and say which machine holds a VLAN that could not be tried. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.65.4",
+      "tag": "v0.65.4",
+      "date": "2026-12-27",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "One VLAN tool: Sweep VLANs. Rows whose VLAN a test machine holds get a Diagnose button that opens the full layered check on that machine. The unit restarts and the test machines stop on update."
     }
   ]
 }
