@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.65.4",
-      "tag": "v0.65.4",
-      "date": "2026-12-27",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "One VLAN tool: Sweep VLANs. Rows whose VLAN a test machine holds get a Diagnose button that opens the full layered check on that machine. The unit restarts and the test machines stop on update."
-    },
-    {
       "version": "0.65.5",
       "tag": "v0.65.5",
       "date": "2026-12-27",
@@ -98,6 +90,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Wi-Fi radio says why it cannot scan; packet viewer fixes; continuity says what was really measured; calm green; one update also installs missing programs; one button allows once in all windows; private and public addresses highlighted; syslog test says ARRIVED or DID NOT ARRIVE and starts with the unit's own address."
+    },
+    {
+      "version": "0.66.10",
+      "tag": "v0.66.10",
+      "date": "2026-12-27",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Machines: one button resets every machine (the ticked ones, or all) onto the newest image, also machines made on the plain Debian image, so they get the tools and programs; a running machine can be stopped and reset in one step. No terminal needed on each laptop."
     }
   ]
 }
