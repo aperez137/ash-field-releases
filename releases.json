@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.61.0",
-      "tag": "v0.61.0",
-      "date": "2026-12-26",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "One window per tool, packet capture with .pcap download, Logs page, optional OS updates card, fleet hold and target at the hub. The unit restarts and the test machines stop on update."
-    },
-    {
       "version": "0.62.0",
       "tag": "v0.62.0",
       "date": "2026-12-26",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "New Sweep VLANs: try a list or range of VLANs from the unit (address, mask, gateway and an Internet test for each) with a matrix report, and one Update all button on the hub. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.65.1",
+      "tag": "v0.65.1",
+      "date": "2026-12-27",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Sweep VLANs verified on a real trunk (25 of 25 VLANs); its headline and progress line are in Spanish. The unit restarts and the test machines stop on update."
     }
   ]
 }
