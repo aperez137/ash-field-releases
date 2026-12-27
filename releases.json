@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.63.1",
-      "tag": "v0.63.1",
-      "date": "2026-12-26",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Fixes the hub pages that did not load after 0.63.0. Update the hub; units are not affected."
-    },
-    {
       "version": "0.64.0",
       "tag": "v0.64.0",
       "date": "2026-12-26",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Sweep VLANs gets a Profile column (address inside the expected subnet, expected gateway) when a profile is saved, also in the exports. The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.66.0",
+      "tag": "v0.66.0",
+      "date": "2026-12-27",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Sweep VLANs becomes the only VLAN tool: tick VLANs and test only those towards another address, save the result as the expected values, green rows for what works. Validate VLANs and the duplicate VLAN cards are gone. More Spanish. The unit restarts and the test machines stop on update."
     }
   ]
 }
