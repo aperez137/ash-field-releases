@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.59.0",
-      "tag": "v0.59.0",
-      "date": "2026-12-26",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Install missing programs from a window, one destination for every window, one-press tools, Wi-Fi channel viewer and Wi-Fi as a way out (simulated radio, not verified on real radio). The unit restarts and the test machines stop on update."
-    },
-    {
       "version": "0.59.1",
       "tag": "v0.59.1",
       "date": "2026-12-26",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Continuity no longer reports false cuts, Compare DNS works behind the local resolver, permission buttons always reachable, more Spanish, Wi-Fi channel map and a read-only radio agent service (NOT VERIFIED on a real card). The unit restarts and the test machines stop on update."
+    },
+    {
+      "version": "0.64.3",
+      "tag": "v0.64.3",
+      "date": "2026-12-26",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Spanish for the Continuity cards, the tools-in-the-machines heading, the missing-program notice and its install confirmation. The unit restarts and the test machines stop on update."
     }
   ]
 }
