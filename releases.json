@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.16",
-      "tag": "v0.66.16",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Fixes the Test machines page that did not load in 0.66.15 (a name used before it was set). The top bar now always says where the box is (site and room) and warns when nobody has said."
-    },
-    {
       "version": "0.66.17",
       "tag": "v0.66.17",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Fixes the documentation site build: unit/fu/*.json (tools.json) is now part of its build context, so the docs container no longer crash-loops after a release."
+    },
+    {
+      "version": "0.66.28",
+      "tag": "v0.66.28",
+      "date": "2026-12-28",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Wi-Fi: a card held busy by another program (NetworkManager, wpa_supplicant) no longer stops the scans; the radio waits, tries again and reads the results the card already holds."
     }
   ]
 }
