@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.2",
-      "tag": "v0.66.2",
-      "date": "2026-12-27",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Long help (what it is for, how to read the output, figures) for every main tool; windows never open shorter than their Run row and buttons even with an old saved size; table headers and figures in Spanish; next steps no longer point to the removed Neighbours card. The unit restarts and the test machines stop on update."
-    },
-    {
       "version": "0.66.3",
       "tag": "v0.66.3",
       "date": "2026-12-27",
@@ -98,6 +90,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Machines a person left running start again by themselves after an update or a restart of the unit. About: the system status no longer stays on Checking after the window refreshes."
+    },
+    {
+      "version": "0.66.14",
+      "tag": "v0.66.14",
+      "date": "2026-12-27",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Test machines have an owner: only the person who created a machine can stop, reset, delete, resize or re-network it, put a copy back or remove copies, and set a new password; the rest is shared. Finding the speed of a serial port, which closes everybody's console, is for the pen holder. The examples of the help guides are translated."
     }
   ]
 }
