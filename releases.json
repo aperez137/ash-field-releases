@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.20",
-      "tag": "v0.66.20",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Fixes the Wi-Fi radio service (it crashed at start) and makes updates start every service of the compose file, so a new unit comes complete. New checklist for installing a unit."
-    },
-    {
       "version": "0.66.21",
       "tag": "v0.66.21",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Connect the unit shows the networks heard as a visible list you tap (it looks by itself on opening); the read-only Wi-Fi tools (networks, access points, channels, country, link) start by themselves instead of showing a blank panel."
+    },
+    {
+      "version": "0.66.32",
+      "tag": "v0.66.32",
+      "date": "2026-12-28",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Wi-Fi tools presented better: networks with band and channel and larger tables, channel chart with counts and a legend, regulatory domain as cards of channel chips with radar channels in amber. Access points now show the Wi-Fi generation (4/5/6/7), spatial streams (MIMO), highest modulation, estimated top rate, beamforming and MU-MIMO, 802.11k/v/r roaming, protected management frames and the access point's own channel use and client count, with a details card per access point."
     }
   ]
 }
