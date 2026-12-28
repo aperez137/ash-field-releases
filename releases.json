@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.18",
-      "tag": "v0.66.18",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Fixes the hub's Settings and Users pages (404: Not Found): the hub now answers the retention, roles and who-is-connected calls that these shared pages make. A 404 on any page now names the request that failed."
-    },
-    {
       "version": "0.66.19",
       "tag": "v0.66.19",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Wi-Fi tools presented like the LAN tools: a question per tool in groups, a search box, a status strip (card, network, country) and the tool opened with a back button."
+    },
+    {
+      "version": "0.66.30",
+      "tag": "v0.66.30",
+      "date": "2026-12-28",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Wi-Fi help windows like the LAN tools (what it is for, what to type, how to read the answer, in both languages) for every Wi-Fi tool; new capacity and coverage planner (access points needed, channels from the country rules); access point list with band, text and problems filters; Connect the unit is the first tile; the setup portal can use the real radio agent when FU_PORTAL_RADIO_SOCKET is set (simulated by default)."
     }
   ]
 }
