@@ -2,16 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.6",
-      "tag": "v0.66.6",
-      "date": "2026-12-27",
-      "min_from": "0.41.0",
-      "manual_steps": [
-        "To get Wireshark and tshark in NEW test machines, rebuild the machine image: bash machines.sh factory (takes several minutes). Existing machines: Tools, Install the missing programs."
-      ],
-      "notes": "Network speed opens by itself with an address that works (it looks for a machine with iperf3 listening and fills the box and the example) and a public address such as 8.8.8.8 gives the delay and the Internet speed. DNS is one card: the system and every DNS server this machine uses, as a table with a verdict (Compare DNS servers is merged into it). The clock check falls back to a web server clock when UDP 123 is blocked. The unit restarts and the test machines stop on update. Packet capture: the Download .pcap button appears only when a file was kept, and a few pings to the gateway are sent while it listens (can be turned off) so an idle network still shows packets. Wireshark and tshark are part of the machine image and of the programs put into existing machines. Console recordings: list on the left, recording on the right."
-    },
-    {
       "version": "0.66.7",
       "tag": "v0.66.7",
       "date": "2026-12-27",
@@ -98,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "The hub gets a Logs page for support: audit, updates and the hub's own errors in one list, who is signed in (an administrator can close another person's sign-in), and one downloadable support report (version, disk, database check, certificate date, each unit's last report, errors of the last 7 days, secrets hidden)."
+    },
+    {
+      "version": "0.66.18",
+      "tag": "v0.66.18",
+      "date": "2026-12-28",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Fixes the hub's Settings and Users pages (404: Not Found): the hub now answers the retention, roles and who-is-connected calls that these shared pages make. A 404 on any page now names the request that failed."
     }
   ]
 }
