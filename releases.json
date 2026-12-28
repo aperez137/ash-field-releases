@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.5",
-      "tag": "v0.66.5",
-      "date": "2026-12-27",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Network speed card redesigned: with the box empty it measures the Internet speed (download and upload, no other machine needed); with an address it measures both directions with iperf3 (any segment, private or public) and says what to do when nothing listens; 'find' lists the machines of this network that have iperf3 listening. Big-number card view. The unit restarts and the test machines stop on update."
-    },
-    {
       "version": "0.66.6",
       "tag": "v0.66.6",
       "date": "2026-12-27",
@@ -98,6 +90,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Fixes the Test machines page that did not load in 0.66.15 (a name used before it was set). The top bar now always says where the box is (site and room) and warns when nobody has said."
+    },
+    {
+      "version": "0.66.17",
+      "tag": "v0.66.17",
+      "date": "2026-12-28",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "The hub gets a Logs page for support: audit, updates and the hub's own errors in one list, who is signed in (an administrator can close another person's sign-in), and one downloadable support report (version, disk, database check, certificate date, each unit's last report, errors of the last 7 days, secrets hidden)."
     }
   ]
 }
