@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.15",
-      "tag": "v0.66.15",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Where this is: site, address, room (IDF), rack, map position and contact in Settings, shown in About with a map (unit, hub, maker). Packet capture: click a packet to see its layers, where each layer's bytes are, the data it carries and the bytes in hex. Documentation brought up to date."
-    },
-    {
       "version": "0.66.16",
       "tag": "v0.66.16",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Wi-Fi: the Summary runs by itself and downloads a report, the Connect panel counts the networks it found, the Wi-Fi card in Network paths is a proper card showing whether the unit is joined, the terminal hint is translated, the problem guide is tighter."
+    },
+    {
+      "version": "0.66.27",
+      "tag": "v0.66.27",
+      "date": "2026-12-28",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Fixes the documentation site build: unit/fu/*.json (tools.json) is now part of its build context, so the docs container no longer crash-loops after a release."
     }
   ]
 }
