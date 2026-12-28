@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.14",
-      "tag": "v0.66.14",
-      "date": "2026-12-27",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Test machines have an owner: only the person who created a machine can stop, reset, delete, resize or re-network it, put a copy back or remove copies, and set a new password; the rest is shared. Finding the speed of a serial port, which closes everybody's console, is for the pen holder. The examples of the help guides are translated."
-    },
-    {
       "version": "0.66.15",
       "tag": "v0.66.15",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Wi-Fi: join a network from the page (an administrator confirms every join; the cable stays the preferred way out; forget the network), a problem guide, a walk test with named points and CSV export, signal bars drawn properly, Settings in two columns."
+    },
+    {
+      "version": "0.66.26",
+      "tag": "v0.66.26",
+      "date": "2026-12-28",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Wi-Fi: the Summary runs by itself and downloads a report, the Connect panel counts the networks it found, the Wi-Fi card in Network paths is a proper card showing whether the unit is joined, the terminal hint is translated, the problem guide is tighter."
     }
   ]
 }
