@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.10",
-      "tag": "v0.66.10",
-      "date": "2026-12-27",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Machines: one button resets every machine (the ticked ones, or all) onto the newest image, also machines made on the plain Debian image, so they get the tools and programs; a running machine can be stopped and reset in one step. No terminal needed on each laptop."
-    },
-    {
       "version": "0.66.11",
       "tag": "v0.66.11",
       "date": "2026-12-27",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Updates start the radio by themselves; wireless analysis tools (access points, link quality, channel survey, regulatory domain, signal watch); Where am I plugged in (LLDP/CDP) and Duplicate IP check; account standard check (audit.sh accounts); more Spanish."
+    },
+    {
+      "version": "0.66.22",
+      "tag": "v0.66.22",
+      "date": "2026-12-28",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Wireless analysis is readable (contrast fixed); the installer creates a local support administrator (fuadmin: key only, no password) and runs the account check at the end; SNMP and automation design written for the owner's decision."
     }
   ]
 }
