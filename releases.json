@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.7",
-      "tag": "v0.66.7",
-      "date": "2026-12-27",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Continuity results are shown like the Self-test: a matrix with a row per machine (result, gateway, DNS, Internet) and, for the picked machine, a block per thing watched with its chart and cuts. The chart line is now drawn and a cut shows as a gap. The unit restarts and the test machines stop on update."
-    },
-    {
       "version": "0.66.8",
       "tag": "v0.66.8",
       "date": "2026-12-27",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Fixes the hub's Settings and Users pages (404: Not Found): the hub now answers the retention, roles and who-is-connected calls that these shared pages make. A 404 on any page now names the request that failed."
+    },
+    {
+      "version": "0.66.19",
+      "tag": "v0.66.19",
+      "date": "2026-12-28",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Wi-Fi: the radio service keeps the right it needs to create its socket, and the page says how to read why it stopped. Unit Logs show the unit's own errors (Process). More texts in Spanish."
     }
   ]
 }
