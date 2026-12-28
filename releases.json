@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.1",
-      "tag": "v0.66.1",
-      "date": "2026-12-27",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Sweep table header lines up with the rows and its buttons stay at the bottom of the screen; the Power page explains itself when empty; Audit, Logs and dates follow the chosen language. The unit restarts and the test machines stop on update."
-    },
-    {
       "version": "0.66.2",
       "tag": "v0.66.2",
       "date": "2026-12-27",
@@ -98,6 +90,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "About window: the Release card is no longer empty on the hub and the unit, and the window, footer and version are read again when it opens and every minute, with a Reload button after an update."
+    },
+    {
+      "version": "0.66.13",
+      "tag": "v0.66.13",
+      "date": "2026-12-27",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Machines a person left running start again by themselves after an update or a restart of the unit. About: the system status no longer stays on Checking after the window refreshes."
     }
   ]
 }
