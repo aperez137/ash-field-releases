@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.17",
-      "tag": "v0.66.17",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "The hub gets a Logs page for support: audit, updates and the hub's own errors in one list, who is signed in (an administrator can close another person's sign-in), and one downloadable support report (version, disk, database check, certificate date, each unit's last report, errors of the last 7 days, secrets hidden)."
-    },
-    {
       "version": "0.66.18",
       "tag": "v0.66.18",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Wi-Fi: a card held busy by another program (NetworkManager, wpa_supplicant) no longer stops the scans; the radio waits, tries again and reads the results the card already holds."
+    },
+    {
+      "version": "0.66.29",
+      "tag": "v0.66.29",
+      "date": "2026-12-28",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Wi-Fi tools presented like the LAN tools: a question per tool in groups, a search box, a status strip (card, network, country) and the tool opened with a back button."
     }
   ]
 }
