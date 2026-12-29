@@ -2,22 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.21",
-      "tag": "v0.66.21",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Updates start the radio by themselves; wireless analysis tools (access points, link quality, channel survey, regulatory domain, signal watch); Where am I plugged in (LLDP/CDP) and Duplicate IP check; account standard check (audit.sh accounts); more Spanish."
-    },
-    {
-      "version": "0.66.22",
-      "tag": "v0.66.22",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Wireless analysis is readable (contrast fixed); the installer creates a local support administrator (fuadmin: key only, no password) and runs the account check at the end; SNMP and automation design written for the owner's decision."
-    },
-    {
       "version": "0.66.23",
       "tag": "v0.66.23",
       "date": "2026-12-28",
@@ -96,6 +80,22 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Wi-Fi tools presented better: networks with band and channel and larger tables, channel chart with counts and a legend, regulatory domain as cards of channel chips with radar channels in amber. Access points now show the Wi-Fi generation (4/5/6/7), spatial streams (MIMO), highest modulation, estimated top rate, beamforming and MU-MIMO, 802.11k/v/r roaming, protected management frames and the access point's own channel use and client count, with a details card per access point."
+    },
+    {
+      "version": "0.66.33",
+      "tag": "v0.66.33",
+      "date": "2026-12-28",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Clear explanations in the Wi-Fi tools: Channels in use gives a concrete recommendation for a new access point and says what the bars mean; the descriptions of Access points, Link quality, Regulatory domain and Signal watch say what they measure and what you get."
+    },
+    {
+      "version": "0.66.34",
+      "tag": "v0.66.34",
+      "date": "2026-12-28",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "The Tools tabs are named LAN and TFTP / FTP / SFTP / SCP (were LAN tools and Device recovery)."
     }
   ]
 }
