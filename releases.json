@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.44",
-      "tag": "v0.66.44",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "New Wi-Fi tool, Card abilities: reads what the unit Wi-Fi card can do at the same time (how many networks it can join at once, on how many channels, access point support). Read only; it changes nothing and touches nothing of the LAN or the test machines. It is the first step to know if a test machine can have its own Wi-Fi connection. Includes everything of 0.66.43. Resizable list and detail panes on every page that has them; the planner is vertical with live results."
-    },
-    {
       "version": "0.66.45",
       "tag": "v0.66.45",
       "date": "2026-12-29",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Platform: the updates service now gets its certificate from Let's Encrypt with the TLS-ALPN-01 challenge through a Caddy front (only port 443 published), with the hardened nginx kept behind it on an internal network; private CA tooling added but not used. Package only, nothing installed by the unit update."
+    },
+    {
+      "version": "0.66.56",
+      "tag": "v0.66.56",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Saved Wi-Fi networks (derived key only, encrypted, kept in the radio service's own folder outside backups) with list, join and forget; Wi-Fi picker for test machines that records the choice (routing through the Wi-Fi card not built). Simulated radio only, NOT VERIFIED on a real card."
     }
   ]
 }
