@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.33",
-      "tag": "v0.66.33",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Clear explanations in the Wi-Fi tools: Channels in use gives a concrete recommendation for a new access point and says what the bars mean; the descriptions of Access points, Link quality, Regulatory domain and Signal watch say what they measure and what you get."
-    },
-    {
       "version": "0.66.34",
       "tag": "v0.66.34",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "New Wi-Fi tool, Card abilities: reads what the unit Wi-Fi card can do at the same time (how many networks it can join at once, on how many channels, access point support). Read only; it changes nothing and touches nothing of the LAN or the test machines. It is the first step to know if a test machine can have its own Wi-Fi connection. Includes everything of 0.66.43. Resizable list and detail panes on every page that has them; the planner is vertical with live results."
+    },
+    {
+      "version": "0.66.45",
+      "tag": "v0.66.45",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Fix: the Unit address card in Settings loaded empty. New Wi-Fi tool What the network gave (address, subnet, gateway, DNS and a check against the subnet the SSID should land in). Default buttons are filled, never white. Spanish wording: unidad instead of caja, puerta de enlace instead of gateway, Haga clic. Platform design document."
     }
   ]
 }
