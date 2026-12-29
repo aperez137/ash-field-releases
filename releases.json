@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.38",
-      "tag": "v0.66.38",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Wi-Fi panels (channels chart, regulatory domain, recommendation) use the full width of the open tool."
-    },
-    {
       "version": "0.66.39",
       "tag": "v0.66.39",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "New Computer compatibility panel in Settings (read only): what the computer is, what its hardware proves per feature, and the catalog answer. The footer licence text is now translated. Wi-Fi tools list no longer drifts down when options are clicked."
+    },
+    {
+      "version": "0.66.50",
+      "tag": "v0.66.50",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Fix: Computer compatibility no longer says no cable card or no Wi-Fi card when the unit runs in a container; the radio service reads the computer sources and what cannot be read is reported as not read."
     }
   ]
 }
