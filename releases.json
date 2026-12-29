@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.37",
-      "tag": "v0.66.37",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Wi-Fi tools: filled buttons and menu entries (none white or transparent), Link quality without a joined network offers the next steps, signal scale on Signal watch and Walk test, planner hides the unused 6 GHz column."
-    },
-    {
       "version": "0.66.38",
       "tag": "v0.66.38",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Fix: the vertical layout of the LAN tool windows did not apply in floating windows (two columns now). Unit address lists only real cards (container and machine cards are hidden, prefixes are configuration) and uses the full width of Settings."
+    },
+    {
+      "version": "0.66.49",
+      "tag": "v0.66.49",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "New Computer compatibility panel in Settings (read only): what the computer is, what its hardware proves per feature, and the catalog answer. The footer licence text is now translated. Wi-Fi tools list no longer drifts down when options are clicked."
     }
   ]
 }
