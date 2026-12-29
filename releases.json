@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.39",
-      "tag": "v0.66.39",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Channel chart legend note on its own line; Power page empty state is a titled panel."
-    },
-    {
       "version": "0.66.40",
       "tag": "v0.66.40",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Fix: Computer compatibility no longer says no cable card or no Wi-Fi card when the unit runs in a container; the radio service reads the computer sources and what cannot be read is reported as not read."
+    },
+    {
+      "version": "0.66.51",
+      "tag": "v0.66.51",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Computer compatibility reads the card driver and hardware virtualisation from the computer without ethtool or /dev/kvm. Spanish text unified (usted, respaldo, informe, computador). Saved Wi-Fi profile library and console banner script added, not yet wired in."
     }
   ]
 }
