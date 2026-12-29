@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.48",
-      "tag": "v0.66.48",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Fix: the vertical layout of the LAN tool windows did not apply in floating windows (two columns now). Unit address lists only real cards (container and machine cards are hidden, prefixes are configuration) and uses the full width of Settings."
-    },
-    {
       "version": "0.66.49",
       "tag": "v0.66.49",
       "date": "2026-12-29",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Test machine desktop: Hide all and Close all buttons, a Windows menu, middle click closes a window in the bar, Ctrl+Alt+D shows the desktop (new and rebuilt images; not tried on a real machine). Network tools confirm with Enter instead of typing yes. Shared screens retry the control channel and say when your keys are not reaching the machine."
+    },
+    {
+      "version": "0.66.60",
+      "tag": "v0.66.60",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Network tools inside a machine: key d runs the quick check at once."
     }
   ]
 }
