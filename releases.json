@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.24",
-      "tag": "v0.66.24",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Wi-Fi tools are one light page in Tools (Wi-Fi tab) with a menu: Summary, Networks in range, Access points, Channels in use, Link quality, Signal watch, Regulatory domain; the dark boxes and the empty access point list are gone; Network paths keeps a link to it."
-    },
-    {
       "version": "0.66.25",
       "tag": "v0.66.25",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "The VLAN sweep and its History are available in Tools with every test machine off: the sweep runs from the unit's network agent, so the page no longer hides it."
+    },
+    {
+      "version": "0.66.36",
+      "tag": "v0.66.36",
+      "date": "2026-12-28",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Wi-Fi tools in the LAN layout: the tools down the left, the open tool fills the rest (no empty page, no back button); Connect the unit shows a table of networks; the planner gives a full radio design."
     }
   ]
 }
