@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.46",
-      "tag": "v0.66.46",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Tool windows and the create-machine form in a vertical layout. Read-only hardware fingerprint, per-feature self-check and compatibility catalog (GET /api/hardware, no screen yet). Signed licence library and signing tool (not wired into the app yet)."
-    },
-    {
       "version": "0.66.47",
       "tag": "v0.66.47",
       "date": "2026-12-29",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Test machines: the network agent can route a machine's traffic out of the unit's Wi-Fi card (source rule, own table, masquerade limited to that machine, removal on stop, failure and restart), tested with fakes only and NOT switched on: a machine's NAT card cannot use it yet. New 'Leaves through' state in the machine list and the Wi-Fi picker, and a help window on LAN, Wi-Fi and an own-MAC adapter. Nothing runs on a real card, NOT VERIFIED."
+    },
+    {
+      "version": "0.66.58",
+      "tag": "v0.66.58",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Consoles: a person who may type (operator or administrator) now sees a button to join a console somebody else has open, so two engineers can work on one port: one writes, the others watch live and ask for control from the bar. Joining sends nothing, so it never takes control by itself. Previously the button was hidden while the port was in use. Spanish: about 600 texts in dialogs and tool screens that stayed in English now have Spanish entries, and a new test fails when one is missing."
     }
   ]
 }
