@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.40",
-      "tag": "v0.66.40",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Phone on the USB cable as a way out: the radio agent finds a phone that shares its Internet by USB tethering, brings its card up with a high route metric so the cable stays first, and the Connect the unit panel has a Phone by USB cable card (look for the phone, then use it after a confirmation)."
-    },
-    {
       "version": "0.66.41",
       "tag": "v0.66.41",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Computer compatibility reads the card driver and hardware virtualisation from the computer without ethtool or /dev/kvm. Spanish text unified (usted, respaldo, informe, computador). Saved Wi-Fi profile library and console banner script added, not yet wired in."
+    },
+    {
+      "version": "0.66.52",
+      "tag": "v0.66.52",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "License panel in Settings and the real licence state in the footer (display only, nothing is blocked), with import of a signed licence and clock rollback protection. Spanish unified in the remaining files. Air between the factory image panel and the create-machine form. Compatibility no longer lists kvm as unread when it was proven another way."
     }
   ]
 }
