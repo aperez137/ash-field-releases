@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.29",
-      "tag": "v0.66.29",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Wi-Fi tools presented like the LAN tools: a question per tool in groups, a search box, a status strip (card, network, country) and the tool opened with a back button."
-    },
-    {
       "version": "0.66.30",
       "tag": "v0.66.30",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Phone on the USB cable as a way out: the radio agent finds a phone that shares its Internet by USB tethering, brings its card up with a high route metric so the cable stays first, and the Connect the unit panel has a Phone by USB cable card (look for the phone, then use it after a confirmation)."
+    },
+    {
+      "version": "0.66.41",
+      "tag": "v0.66.41",
+      "date": "2026-12-28",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Setup portal switch: a new Wi-Fi tool, Setup portal, opens and closes the portal from the unit page (administrator, confirmation, audited). It is off by default, shows the address a phone must use (the one this page was opened on, plus the portal port), and closes by itself after the chosen time. The portal is always published and uses the real radio by default, so an update needs no manual step on any unit."
     }
   ]
 }
