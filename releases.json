@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.25",
-      "tag": "v0.66.25",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Wi-Fi: join a network from the page (an administrator confirms every join; the cable stays the preferred way out; forget the network), a problem guide, a walk test with named points and CSV export, signal bars drawn properly, Settings in two columns."
-    },
-    {
       "version": "0.66.26",
       "tag": "v0.66.26",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Wi-Fi tools in the LAN layout: the tools down the left, the open tool fills the rest (no empty page, no back button); Connect the unit shows a table of networks; the planner gives a full radio design."
+    },
+    {
+      "version": "0.66.37",
+      "tag": "v0.66.37",
+      "date": "2026-12-28",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Wi-Fi tools: filled buttons and menu entries (none white or transparent), Link quality without a joined network offers the next steps, signal scale on Signal watch and Walk test, planner hides the unused 6 GHz column."
     }
   ]
 }
