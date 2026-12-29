@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.41",
-      "tag": "v0.66.41",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Setup portal switch: a new Wi-Fi tool, Setup portal, opens and closes the portal from the unit page (administrator, confirmation, audited). It is off by default, shows the address a phone must use (the one this page was opened on, plus the portal port), and closes by itself after the chosen time. The portal is always published and uses the real radio by default, so an update needs no manual step on any unit."
-    },
-    {
       "version": "0.66.42",
       "tag": "v0.66.42",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "License panel in Settings and the real licence state in the footer (display only, nothing is blocked), with import of a signed licence and clock rollback protection. Spanish unified in the remaining files. Air between the factory image panel and the create-machine form. Compatibility no longer lists kvm as unread when it was proven another way."
+    },
+    {
+      "version": "0.66.53",
+      "tag": "v0.66.53",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Licence: import refuses an older licence (serial or issue date), accepts equal and newer; a background tick advances the clock floor, kept in two files; clock-behind notices; hub time sample function ready but the hub does not send its time yet."
     }
   ]
 }
