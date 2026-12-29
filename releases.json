@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.23",
-      "tag": "v0.66.23",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "SNMP check (v2c, read only, the community travels on the standard input and is never kept); About names the computer's own accounts as left untouched; way-out events say when only the hub did not answer."
-    },
-    {
       "version": "0.66.24",
       "tag": "v0.66.24",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "The Tools tabs are named LAN and TFTP / FTP / SFTP / SCP (were LAN tools and Device recovery)."
+    },
+    {
+      "version": "0.66.35",
+      "tag": "v0.66.35",
+      "date": "2026-12-28",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "The VLAN sweep and its History are available in Tools with every test machine off: the sweep runs from the unit's network agent, so the page no longer hides it."
     }
   ]
 }
