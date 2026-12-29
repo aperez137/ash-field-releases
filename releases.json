@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.45",
-      "tag": "v0.66.45",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Fix: the Unit address card in Settings loaded empty. New Wi-Fi tool What the network gave (address, subnet, gateway, DNS and a check against the subnet the SSID should land in). Default buttons are filled, never white. Spanish wording: unidad instead of caja, puerta de enlace instead of gateway, Haga clic. Platform design document."
-    },
-    {
       "version": "0.66.46",
       "tag": "v0.66.46",
       "date": "2026-12-29",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Saved Wi-Fi networks (derived key only, encrypted, kept in the radio service's own folder outside backups) with list, join and forget; Wi-Fi picker for test machines that records the choice (routing through the Wi-Fi card not built). Simulated radio only, NOT VERIFIED on a real card."
+    },
+    {
+      "version": "0.66.57",
+      "tag": "v0.66.57",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Test machines: the network agent can route a machine's traffic out of the unit's Wi-Fi card (source rule, own table, masquerade limited to that machine, removal on stop, failure and restart), tested with fakes only and NOT switched on: a machine's NAT card cannot use it yet. New 'Leaves through' state in the machine list and the Wi-Fi picker, and a help window on LAN, Wi-Fi and an own-MAC adapter. Nothing runs on a real card, NOT VERIFIED."
     }
   ]
 }
