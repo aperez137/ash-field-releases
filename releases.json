@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.30",
-      "tag": "v0.66.30",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Wi-Fi help windows like the LAN tools (what it is for, what to type, how to read the answer, in both languages) for every Wi-Fi tool; new capacity and coverage planner (access points needed, channels from the country rules); access point list with band, text and problems filters; Connect the unit is the first tile; the setup portal can use the real radio agent when FU_PORTAL_RADIO_SOCKET is set (simulated by default)."
-    },
-    {
       "version": "0.66.31",
       "tag": "v0.66.31",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Setup portal switch: a new Wi-Fi tool, Setup portal, opens and closes the portal from the unit page (administrator, confirmation, audited). It is off by default, shows the address a phone must use (the one this page was opened on, plus the portal port), and closes by itself after the chosen time. The portal is always published and uses the real radio by default, so an update needs no manual step on any unit."
+    },
+    {
+      "version": "0.66.42",
+      "tag": "v0.66.42",
+      "date": "2026-12-28",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Wi-Fi access: a new tool, Wi-Fi access history, lists who connected the unit, when, from which address and device, to which network, by which way and with what result, from the unit page and from the setup portal (passwords and the confirmation code are never recorded; kept 15 days by default). The portal asks the person for a name. Setup portal switch (open and close from the unit page, closes by itself, shows the address a phone must use). Phone by USB cable as a way out. VLAN sweep wording: Unit host. Updates need no manual step."
     }
   ]
 }
