@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.49",
-      "tag": "v0.66.49",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "New Computer compatibility panel in Settings (read only): what the computer is, what its hardware proves per feature, and the catalog answer. The footer licence text is now translated. Wi-Fi tools list no longer drifts down when options are clicked."
-    },
-    {
       "version": "0.66.50",
       "tag": "v0.66.50",
       "date": "2026-12-29",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Network tools inside a machine: key d runs the quick check at once."
+    },
+    {
+      "version": "0.66.61",
+      "tag": "v0.66.61",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "The unit can make its own setup Wi-Fi (hotspot) with a one-time random password, confirmed by a button, with automatic stop. Not tried on real hardware."
     }
   ]
 }
