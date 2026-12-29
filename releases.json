@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.28",
-      "tag": "v0.66.28",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Wi-Fi: a card held busy by another program (NetworkManager, wpa_supplicant) no longer stops the scans; the radio waits, tries again and reads the results the card already holds."
-    },
-    {
       "version": "0.66.29",
       "tag": "v0.66.29",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Channel chart legend note on its own line; Power page empty state is a titled panel."
+    },
+    {
+      "version": "0.66.40",
+      "tag": "v0.66.40",
+      "date": "2026-12-28",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Phone on the USB cable as a way out: the radio agent finds a phone that shares its Internet by USB tethering, brings its card up with a high route metric so the cable stays first, and the Connect the unit panel has a Phone by USB cable card (look for the phone, then use it after a confirmation)."
     }
   ]
 }
