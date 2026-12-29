@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.47",
-      "tag": "v0.66.47",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Setup portal fixes: clear message when the card carries the way out, lost-connection screen, no stale results for a new visitor, Spanish by default on a Spanish phone, real failure reasons, accessibility. Wi-Fi radios inventory (internal and USB) with driver recommendation in Card abilities. Copy the address works on plain http pages."
-    },
-    {
       "version": "0.66.48",
       "tag": "v0.66.48",
       "date": "2026-12-29",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Consoles: a person who may type (operator or administrator) now sees a button to join a console somebody else has open, so two engineers can work on one port: one writes, the others watch live and ask for control from the bar. Joining sends nothing, so it never takes control by itself. Previously the button was hidden while the port was in use. Spanish: about 600 texts in dialogs and tool screens that stayed in English now have Spanish entries, and a new test fails when one is missing."
+    },
+    {
+      "version": "0.66.59",
+      "tag": "v0.66.59",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Test machine desktop: Hide all and Close all buttons, a Windows menu, middle click closes a window in the bar, Ctrl+Alt+D shows the desktop (new and rebuilt images; not tried on a real machine). Network tools confirm with Enter instead of typing yes. Shared screens retry the control channel and say when your keys are not reaching the machine."
     }
   ]
 }
