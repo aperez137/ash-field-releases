@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.31",
-      "tag": "v0.66.31",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Connect the unit shows the networks heard as a visible list you tap (it looks by itself on opening); the read-only Wi-Fi tools (networks, access points, channels, country, link) start by themselves instead of showing a blank panel."
-    },
-    {
       "version": "0.66.32",
       "tag": "v0.66.32",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Wi-Fi access: a new tool, Wi-Fi access history, lists who connected the unit, when, from which address and device, to which network, by which way and with what result, from the unit page and from the setup portal (passwords and the confirmation code are never recorded; kept 15 days by default). The portal asks the person for a name. Setup portal switch (open and close from the unit page, closes by itself, shows the address a phone must use). Phone by USB cable as a way out. VLAN sweep wording: Unit host. Updates need no manual step."
+    },
+    {
+      "version": "0.66.43",
+      "tag": "v0.66.43",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Connect the unit is now vertical: the networks list on the left, and the password is asked in the detail card only after a network is chosen. New Unit address card in Settings: see how each cable card is set (DHCP or fixed address, gateway, DNS, MAC) and change it from the page with a button confirmation; the old address comes back by itself unless the new one is confirmed in time, with no SSH needed. Backlog: VM on Wi-Fi."
     }
   ]
 }
