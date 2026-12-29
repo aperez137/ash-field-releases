@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.32",
-      "tag": "v0.66.32",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Wi-Fi tools presented better: networks with band and channel and larger tables, channel chart with counts and a legend, regulatory domain as cards of channel chips with radar channels in amber. Access points now show the Wi-Fi generation (4/5/6/7), spatial streams (MIMO), highest modulation, estimated top rate, beamforming and MU-MIMO, 802.11k/v/r roaming, protected management frames and the access point's own channel use and client count, with a details card per access point."
-    },
-    {
       "version": "0.66.33",
       "tag": "v0.66.33",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Connect the unit is now vertical: the networks list on the left, and the password is asked in the detail card only after a network is chosen. New Unit address card in Settings: see how each cable card is set (DHCP or fixed address, gateway, DNS, MAC) and change it from the page with a button confirmation; the old address comes back by itself unless the new one is confirmed in time, with no SSH needed. Backlog: VM on Wi-Fi."
+    },
+    {
+      "version": "0.66.44",
+      "tag": "v0.66.44",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "New Wi-Fi tool, Card abilities: reads what the unit Wi-Fi card can do at the same time (how many networks it can join at once, on how many channels, access point support). Read only; it changes nothing and touches nothing of the LAN or the test machines. It is the first step to know if a test machine can have its own Wi-Fi connection. Includes everything of 0.66.43. Resizable list and detail panes on every page that has them; the planner is vertical with live results."
     }
   ]
 }
