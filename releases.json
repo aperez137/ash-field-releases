@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.34",
-      "tag": "v0.66.34",
-      "date": "2026-12-28",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "The Tools tabs are named LAN and TFTP / FTP / SFTP / SCP (were LAN tools and Device recovery)."
-    },
-    {
       "version": "0.66.35",
       "tag": "v0.66.35",
       "date": "2026-12-28",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Fix: the Unit address card in Settings loaded empty. New Wi-Fi tool What the network gave (address, subnet, gateway, DNS and a check against the subnet the SSID should land in). Default buttons are filled, never white. Spanish wording: unidad instead of caja, puerta de enlace instead of gateway, Haga clic. Platform design document."
+    },
+    {
+      "version": "0.66.46",
+      "tag": "v0.66.46",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Tool windows and the create-machine form in a vertical layout. Read-only hardware fingerprint, per-feature self-check and compatibility catalog (GET /api/hardware, no screen yet). Signed licence library and signing tool (not wired into the app yet)."
     }
   ]
 }
