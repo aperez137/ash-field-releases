@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.51",
-      "tag": "v0.66.51",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Computer compatibility reads the card driver and hardware virtualisation from the computer without ethtool or /dev/kvm. Spanish text unified (usted, respaldo, informe, computador). Saved Wi-Fi profile library and console banner script added, not yet wired in."
-    },
-    {
       "version": "0.66.52",
       "tag": "v0.66.52",
       "date": "2026-12-29",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Invitation links for guests to chosen consoles (update the hub and the units). The Wi-Fi dialog of a test machine asks for the way out first: cable, Wi-Fi or both (recorded, not applied yet)."
+    },
+    {
+      "version": "0.66.63",
+      "tag": "v0.66.63",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Temporary hub users with end time, per-console scope and TOTP second factor; setup Wi-Fi that starts by itself on a first boot with no way out; file upload to the TFTP, SCP and FTP folders from the unit page; Wi-Fi conflict check between test machines; public page for the update server. Hub and units must both be updated. Not verified on hardware."
     }
   ]
 }
