@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.61",
-      "tag": "v0.66.61",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "The unit can make its own setup Wi-Fi (hotspot) with a one-time random password, confirmed by a button, with automatic stop. Not tried on real hardware."
-    },
-    {
       "version": "0.66.62",
       "tag": "v0.66.62",
       "date": "2026-12-29",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Platform: administration console for the registration server in English and Spanish, end to end tests of unit and server together with three fixes found by them, a call to release a serial, and a deployment runbook. Nothing changes for units that have no platform address."
+    },
+    {
+      "version": "0.66.73",
+      "tag": "v0.66.73",
+      "date": "2026-12-30",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Platform tooling: a licence issuing workflow for the build host (keys, issue, batch, verify, renew, upload) and a package to run one isolated hub per tenant. Nothing changes for running units and hubs."
     }
   ]
 }
