@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.65",
-      "tag": "v0.66.65",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Hotspot that can no longer stay on forever after an update; encrypted backup and restore of the hub; Spanish option and one window for the tools inside machines; denser screens that use the full width. Hub and units must both be updated. Not verified on hardware."
-    },
-    {
       "version": "0.66.66",
       "tag": "v0.66.66",
       "date": "2026-12-29",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Fixes the package of 0.66.75, whose image held folders that the service user could not open: the hub answered 403 and every update to it went back to 0.66.74. The package builder now sets the modes itself and checks the image as the service user before signing. Do not install 0.66.75: use this one."
+    },
+    {
+      "version": "0.66.77",
+      "tag": "v0.66.77",
+      "date": "2026-12-30",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Licence modes (off, observe, on; off by default so nothing changes by itself; a verified licence may ask for more). Hub switch with automatic return: a unit tries a new hub, goes back to the old one if it does not register or is not confirmed, and keeps reporting to the old one for some days. PDF and Markdown reports for the hub (units, events, audit, releases, users, temporary users, files, backups) and an information sheet of the unit."
     }
   ]
 }
