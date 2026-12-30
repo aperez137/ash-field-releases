@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.58",
-      "tag": "v0.66.58",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Consoles: a person who may type (operator or administrator) now sees a button to join a console somebody else has open, so two engineers can work on one port: one writes, the others watch live and ask for control from the bar. Joining sends nothing, so it never takes control by itself. Previously the button was hidden while the port was in use. Spanish: about 600 texts in dialogs and tool screens that stayed in English now have Spanish entries, and a new test fails when one is missing."
-    },
-    {
       "version": "0.66.59",
       "tag": "v0.66.59",
       "date": "2026-12-29",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Full review pass: faster pages (cache validators, compression, SQLite tuning), safer updates and uploads, background loops that restart themselves, a hotspot that opens and closes the setup gate, clearer screens in every module in English and Spanish, the public update page in both languages with the ASH badge, new runbooks. Update the hub and the units together. Set FU_HUB_PUBLIC_HOST on the hub."
+    },
+    {
+      "version": "0.66.70",
+      "tag": "v0.66.70",
+      "date": "2026-12-30",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "The remaining background loops restart themselves after an error; the file relay recovers from a 404 after a unit restart; the setup hotspot waits while clients are connected; hub Units become cards on a phone, shorter temporary users form, copyable commands and Spanish fixes in Tools. The public update page needs its site folder copied to the server to show English."
     }
   ]
 }
