@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.56",
-      "tag": "v0.66.56",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Saved Wi-Fi networks (derived key only, encrypted, kept in the radio service's own folder outside backups) with list, join and forget; Wi-Fi picker for test machines that records the choice (routing through the Wi-Fi card not built). Simulated radio only, NOT VERIFIED on a real card."
-    },
-    {
       "version": "0.66.57",
       "tag": "v0.66.57",
       "date": "2026-12-29",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "More of the network tools speak Spanish (where, public, ping, dns, ports, web, neighbors, scan and the Internet part of speed); the hotspot time settings are in the unit compose file; a real-nginx smoke test script for the public update server. The smoke test is not verified until it is run once with docker."
+    },
+    {
+      "version": "0.66.68",
+      "tag": "v0.66.68",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "All the network tools can speak Spanish; the hub reads the catalog a third time before reporting a mismatch and says what it read; the table header no longer covers the first row in the hub lists."
     }
   ]
 }
