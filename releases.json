@@ -2,22 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.53",
-      "tag": "v0.66.53",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Licence: import refuses an older licence (serial or issue date), accepts equal and newer; a background tick advances the clock floor, kept in two files; clock-behind notices; hub time sample function ready but the hub does not send its time yet."
-    },
-    {
-      "version": "0.66.54",
-      "tag": "v0.66.54",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Platform: first service package, updates (signed catalog and release bundles served read-only over HTTPS), with a publish script that refuses anything whose signature does not verify. Package only, nothing installed by the unit update."
-    },
-    {
       "version": "0.66.55",
       "tag": "v0.66.55",
       "date": "2026-12-29",
@@ -96,6 +80,22 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Files through the hub to the TFTP, SCP and FTP folders of a unit with a separate files right; Gear to unit panel on each serial console; many screen and Spanish fixes in the hub and the unit. Hub and units must both be updated. Not verified on hardware."
+    },
+    {
+      "version": "0.66.65",
+      "tag": "v0.66.65",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Hotspot that can no longer stay on forever after an update; encrypted backup and restore of the hub; Spanish option and one window for the tools inside machines; denser screens that use the full width. Hub and units must both be updated. Not verified on hardware."
+    },
+    {
+      "version": "0.66.66",
+      "tag": "v0.66.66",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Security fixes from two reviews (files that gear sent to a unit need their own right, scope gate and address checks, backup size caps, Wi-Fi lock); fix of the public update page root rule; screen and Spanish fixes in the hub and the unit. Hub and units must both be updated. Not verified on hardware."
     }
   ]
 }
