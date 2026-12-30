@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.57",
-      "tag": "v0.66.57",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Test machines: the network agent can route a machine's traffic out of the unit's Wi-Fi card (source rule, own table, masquerade limited to that machine, removal on stop, failure and restart), tested with fakes only and NOT switched on: a machine's NAT card cannot use it yet. New 'Leaves through' state in the machine list and the Wi-Fi picker, and a help window on LAN, Wi-Fi and an own-MAC adapter. Nothing runs on a real card, NOT VERIFIED."
-    },
-    {
       "version": "0.66.58",
       "tag": "v0.66.58",
       "date": "2026-12-29",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "All the network tools can speak Spanish; the hub reads the catalog a third time before reporting a mismatch and says what it read; the table header no longer covers the first row in the hub lists."
+    },
+    {
+      "version": "0.66.69",
+      "tag": "v0.66.69",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Full review pass: faster pages (cache validators, compression, SQLite tuning), safer updates and uploads, background loops that restart themselves, a hotspot that opens and closes the setup gate, clearer screens in every module in English and Spanish, the public update page in both languages with the ASH badge, new runbooks. Update the hub and the units together. Set FU_HUB_PUBLIC_HOST on the hub."
     }
   ]
 }
