@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.52",
-      "tag": "v0.66.52",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "License panel in Settings and the real licence state in the footer (display only, nothing is blocked), with import of a signed licence and clock rollback protection. Spanish unified in the remaining files. Air between the factory image panel and the create-machine form. Compatibility no longer lists kvm as unread when it was proven another way."
-    },
-    {
       "version": "0.66.53",
       "tag": "v0.66.53",
       "date": "2026-12-29",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Temporary hub users with end time, per-console scope and TOTP second factor; setup Wi-Fi that starts by itself on a first boot with no way out; file upload to the TFTP, SCP and FTP folders from the unit page; Wi-Fi conflict check between test machines; public page for the update server. Hub and units must both be updated. Not verified on hardware."
+    },
+    {
+      "version": "0.66.64",
+      "tag": "v0.66.64",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Files through the hub to the TFTP, SCP and FTP folders of a unit with a separate files right; Gear to unit panel on each serial console; many screen and Spanish fixes in the hub and the unit. Hub and units must both be updated. Not verified on hardware."
     }
   ]
 }
