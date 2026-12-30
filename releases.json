@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.55",
-      "tag": "v0.66.55",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Platform: the updates service now gets its certificate from Let's Encrypt with the TLS-ALPN-01 challenge through a Caddy front (only port 443 published), with the hardened nginx kept behind it on an internal network; private CA tooling added but not used. Package only, nothing installed by the unit update."
-    },
-    {
       "version": "0.66.56",
       "tag": "v0.66.56",
       "date": "2026-12-29",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Security fixes from two reviews (files that gear sent to a unit need their own right, scope gate and address checks, backup size caps, Wi-Fi lock); fix of the public update page root rule; screen and Spanish fixes in the hub and the unit. Hub and units must both be updated. Not verified on hardware."
+    },
+    {
+      "version": "0.66.67",
+      "tag": "v0.66.67",
+      "date": "2026-12-29",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "More of the network tools speak Spanish (where, public, ping, dns, ports, web, neighbors, scan and the Internet part of speed); the hotspot time settings are in the unit compose file; a real-nginx smoke test script for the public update server. The smoke test is not verified until it is run once with docker."
     }
   ]
 }
