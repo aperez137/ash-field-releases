@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.59",
-      "tag": "v0.66.59",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Test machine desktop: Hide all and Close all buttons, a Windows menu, middle click closes a window in the bar, Ctrl+Alt+D shows the desktop (new and rebuilt images; not tried on a real machine). Network tools confirm with Enter instead of typing yes. Shared screens retry the control channel and say when your keys are not reaching the machine."
-    },
-    {
       "version": "0.66.60",
       "tag": "v0.66.60",
       "date": "2026-12-29",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "The remaining background loops restart themselves after an error; the file relay recovers from a 404 after a unit restart; the setup hotspot waits while clients are connected; hub Units become cards on a phone, shorter temporary users form, copyable commands and Spanish fixes in Tools. The public update page needs its site folder copied to the server to show English."
+    },
+    {
+      "version": "0.66.71",
+      "tag": "v0.66.71",
+      "date": "2026-12-30",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "First platform building blocks: the unit can register with a platform and show its claim code (off until a platform address is set), and the registration server package is included. Nothing changes for existing units."
     }
   ]
 }
