@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.60",
-      "tag": "v0.66.60",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Network tools inside a machine: key d runs the quick check at once."
-    },
-    {
       "version": "0.66.61",
       "tag": "v0.66.61",
       "date": "2026-12-29",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "First platform building blocks: the unit can register with a platform and show its claim code (off until a platform address is set), and the registration server package is included. Nothing changes for existing units."
+    },
+    {
+      "version": "0.66.72",
+      "tag": "v0.66.72",
+      "date": "2026-12-30",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Platform: administration console for the registration server in English and Spanish, end to end tests of unit and server together with three fixes found by them, a call to release a serial, and a deployment runbook. Nothing changes for units that have no platform address."
     }
   ]
 }
