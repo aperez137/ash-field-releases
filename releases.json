@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.62",
-      "tag": "v0.66.62",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Invitation links for guests to chosen consoles (update the hub and the units). The Wi-Fi dialog of a test machine asks for the way out first: cable, Wi-Fi or both (recorded, not applied yet)."
-    },
-    {
       "version": "0.66.63",
       "tag": "v0.66.63",
       "date": "2026-12-29",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Platform tooling: a licence issuing workflow for the build host (keys, issue, batch, verify, renew, upload) and a package to run one isolated hub per tenant. Nothing changes for running units and hubs."
+    },
+    {
+      "version": "0.66.74",
+      "tag": "v0.66.74",
+      "date": "2026-12-30",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "VLAN sweep: testing only some VLANs again now updates those rows and keeps the whole matrix of the run; Run all again repeats every VLAN. Registration server deployment package for a host with one address (shared Caddy, site block script with rollback, check script, runbook)."
     }
   ]
 }
