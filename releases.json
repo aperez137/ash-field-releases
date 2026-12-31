@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.79",
-      "tag": "v0.66.79",
-      "date": "2026-12-30",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Every hub page uses the room of wide screens (centred container, readable text width, people and add-user form side by side, one pair of report buttons), history, events and audit draw 100 rows at a time with sticky headers, the Units page opens a detail panel, 3AV support lists each unit allowance. Unit screens: no blank holes or overflow on Hub link, Users and Audit, phone cards instead of cut tables, a 44 px phone top bar, better contrast, and a Choose file button on Settings Licence that previews tenant, dates and limits before Import. Speed: versioned immutable static links, the language files as one bundle (unit 76 to 40 requests, hub 33 to 16), timeouts on every call, polling paused in a hidden tab, an index on audit(at). Reliability: atomic state-file writes, the network revert note is deleted only after a successful restore, the radio renew no longer blocks the loop, background tasks restart after an error, and an update whose new version answers the same HTTP error five times in a row rolls back early. The licence public key travels inside the release image, so a unit checks a licence with nothing copied by hand. The registration image makes its files readable by the service user."
-    },
-    {
       "version": "0.66.80",
       "tag": "v0.66.80",
       "date": "2026-12-30",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Folded panels on Test machines stay as left. Settings in tabs (General, Network, License, System) with compact cards; no empty bar in Unit address. Entitlement architecture doc. Subscription layer on the hub (off by default). Service lease signed by the hub and enforced by the unit (off by default). Update gating by licence end date and subscription (off by default). Sign-up and control-plane skeleton (off by default). Appliance installer script (not verified on real Debian 13). Dated factory base with age and stale warning. NOT VERIFIED on a real unit, hub or Debian 13 install."
+    },
+    {
+      "version": "0.66.91",
+      "tag": "v0.66.91",
+      "date": "2026-12-31",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Settings repair after the first look at 0.66.90 on a real unit: Where this is no longer runs out of its card (fields fill their cells, the 420 px cap is lifted) and goes under the two columns so they stay balanced; Save sits next to its field; Show map and Open in Maps sit on the Save line; a unit with no hub says Not needed in Service lease instead of Missing. NOT VERIFIED on the real unit."
     }
   ]
 }
