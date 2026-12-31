@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.66",
-      "tag": "v0.66.66",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Security fixes from two reviews (files that gear sent to a unit need their own right, scope gate and address checks, backup size caps, Wi-Fi lock); fix of the public update page root rule; screen and Spanish fixes in the hub and the unit. Hub and units must both be updated. Not verified on hardware."
-    },
-    {
       "version": "0.66.67",
       "tag": "v0.66.67",
       "date": "2026-12-29",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Licence modes (off, observe, on; off by default so nothing changes by itself; a verified licence may ask for more). Hub switch with automatic return: a unit tries a new hub, goes back to the old one if it does not register or is not confirmed, and keeps reporting to the old one for some days. PDF and Markdown reports for the hub (units, events, audit, releases, users, temporary users, files, backups) and an information sheet of the unit."
+    },
+    {
+      "version": "0.66.78",
+      "tag": "v0.66.78",
+      "date": "2026-12-30",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "The hub Releases card offers Download for the newest version of the catalog even when the hub already holds an older package, and a version that already failed on this hub needs an extra confirmation. When the new version answers with an HTTP error the update says which one (for example HTTP 403) instead of only did not answer. PDF and Markdown reports for Syslog, the file-server tabs and the unit users (no secrets). The licence public key is copied as a clean PEM block (export-public). The roadmap is brought up to date."
     }
   ]
 }
