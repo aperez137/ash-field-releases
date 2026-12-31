@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.78",
-      "tag": "v0.66.78",
-      "date": "2026-12-30",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "The hub Releases card offers Download for the newest version of the catalog even when the hub already holds an older package, and a version that already failed on this hub needs an extra confirmation. When the new version answers with an HTTP error the update says which one (for example HTTP 403) instead of only did not answer. PDF and Markdown reports for Syslog, the file-server tabs and the unit users (no secrets). The licence public key is copied as a clean PEM block (export-public). The roadmap is brought up to date."
-    },
-    {
       "version": "0.66.79",
       "tag": "v0.66.79",
       "date": "2026-12-30",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Signed licence policy: the licence carries enforce (off/observe/on) and the machine rights (full/apt/none), delivered by the hub and applied to new and running test machines; the stricter value wins and a client cannot lower it. Hub shows every unit's licence state, days left, mode and last report, and audits state changes. Settings card Machine rights. NOT VERIFIED on a real unit and hub."
+    },
+    {
+      "version": "0.66.90",
+      "tag": "v0.66.90",
+      "date": "2026-12-31",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Folded panels on Test machines stay as left. Settings in tabs (General, Network, License, System) with compact cards; no empty bar in Unit address. Entitlement architecture doc. Subscription layer on the hub (off by default). Service lease signed by the hub and enforced by the unit (off by default). Update gating by licence end date and subscription (off by default). Sign-up and control-plane skeleton (off by default). Appliance installer script (not verified on real Debian 13). Dated factory base with age and stale warning. NOT VERIFIED on a real unit, hub or Debian 13 install."
     }
   ]
 }
