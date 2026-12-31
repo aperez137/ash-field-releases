@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.76",
-      "tag": "v0.66.76",
-      "date": "2026-12-30",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Fixes the package of 0.66.75, whose image held folders that the service user could not open: the hub answered 403 and every update to it went back to 0.66.74. The package builder now sets the modes itself and checks the image as the service user before signing. Do not install 0.66.75: use this one."
-    },
-    {
       "version": "0.66.77",
       "tag": "v0.66.77",
       "date": "2026-12-30",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Invitation links: the duration is chosen from a list of usual times (15 min to 3 days) or typed freely (30s, 45m, 2h, 1d; a bare number is minutes), with a grey example. NOT VERIFIED on the real hub."
+    },
+    {
+      "version": "0.66.88",
+      "tag": "v0.66.88",
+      "date": "2026-12-31",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Test machine screen: a light desktop with Terminal, Web browser, close terminals, close browsers, close all and Update; the in-machine Network tools and Remote desktop buttons are gone (the unit's Tools page runs the tools). New unit setting FU_MACHINES_SUDO (full, apt, none) for what an engineer may install. Help texts of invitation duration, licenses by client and the machine desktop; docs/guest-desktop.md. The new bar reaches machines after the factory machine is Reset on a newer image. NOT VERIFIED on a real machine."
     }
   ]
 }
