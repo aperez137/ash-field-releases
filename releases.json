@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.69",
-      "tag": "v0.66.69",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Full review pass: faster pages (cache validators, compression, SQLite tuning), safer updates and uploads, background loops that restart themselves, a hotspot that opens and closes the setup gate, clearer screens in every module in English and Spanish, the public update page in both languages with the ASH badge, new runbooks. Update the hub and the units together. Set FU_HUB_PUBLIC_HOST on the hub."
-    },
-    {
       "version": "0.66.70",
       "tag": "v0.66.70",
       "date": "2026-12-30",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Hub: Remote access cell no longer runs over its label; Units list shows name and address with counts in the detail panel, a relative last report, rare actions under More; a flap warning with Fold repeats in History and Events; Files page guide; 3AV support command is a validated form (token through the environment); phone layouts fit 390 px; Backup cards equal height; file pickers styled. Help question mark on every page of the hub and the unit, one helper, closes with Esc, a second press or a click outside. About shows the real license state. Language audit: a glossary (docs/glossary.md) with a test, Spanish for strings that stayed in English, American spelling in English, reports in Spanish complete. Button-by-button walk of every page in EN and ES: lost-contact bar names the hub, search puts an exact title first, License is found by the search. scripts/make_package.py reads the license public key with the standard library only. NOT VERIFIED on the real hub or unit until installed."
+    },
+    {
+      "version": "0.66.81",
+      "tag": "v0.66.81",
+      "date": "2026-12-30",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Hub: the Units detail is a floating window closed with x, Esc or a click outside, so the list keeps its width. The hub holds the client license (import once, units used and allowed, observe mode only), hands it to units whose signature verifies, and shows the real state in About and the footer. Unit: About place card full width with facts two to a line; license limits (units, virtual machines, radios, modules) in observe and on modes, off by default; signed revocation lists; the hub time moves the license clock forward only; the About license line opens Settings. Registration server: health checks the database, status and per-tenant listing, consistent backup, no access log. Reliability: atomic writes for the remaining state files, polling paused in a hidden tab, bad request bodies answer 400 instead of 500. NOT VERIFIED on real devices until installed."
     }
   ]
 }
