@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.72",
-      "tag": "v0.66.72",
-      "date": "2026-12-30",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Platform: administration console for the registration server in English and Spanish, end to end tests of unit and server together with three fixes found by them, a call to release a serial, and a deployment runbook. Nothing changes for units that have no platform address."
-    },
-    {
       "version": "0.66.73",
       "tag": "v0.66.73",
       "date": "2026-12-30",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Report PDF only where a document is handed over, the other pages keep Report .md; reports no longer print a telephone number; Sync now works for administrators; the network card editor no longer spills over the License card; the release notes Show all link sits inside its card. NOT VERIFIED on the real hub and unit."
+    },
+    {
+      "version": "0.66.84",
+      "tag": "v0.66.84",
+      "date": "2026-12-31",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Faster pages: scripts are joined into a few cached bundles. The hub reads releases from a primary and a mirror source, with a Test connection button. Units can export a hardware catalogue request. The hub shows units by client, and a revocation import says what it revokes. The unit Hub link page shows the license with Sync now. The registration server delivers revocation lists and has an encrypted backup with a timer. NOT VERIFIED on the real hub and unit."
     }
   ]
 }
