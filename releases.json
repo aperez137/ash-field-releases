@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.71",
-      "tag": "v0.66.71",
-      "date": "2026-12-30",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "First platform building blocks: the unit can register with a platform and show its claim code (off until a platform address is set), and the registration server package is included. Nothing changes for existing units."
-    },
-    {
       "version": "0.66.72",
       "tag": "v0.66.72",
       "date": "2026-12-30",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Tools page of the unit loads again; License card shows state, days left and limits at a glance with a Sync now button; the hub unit window can be moved; customer logo and product name centred; release notes no longer cut mid-word; hub Units reads the catalog less often; deleting a test machine no longer stalls the unit; Events report buttons, phone top bar and menu search hint fixed. NOT VERIFIED on the real hub and unit."
+    },
+    {
+      "version": "0.66.83",
+      "tag": "v0.66.83",
+      "date": "2026-12-30",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Report PDF only where a document is handed over, the other pages keep Report .md; reports no longer print a telephone number; Sync now works for administrators; the network card editor no longer spills over the License card; the release notes Show all link sits inside its card. NOT VERIFIED on the real hub and unit."
     }
   ]
 }
