@@ -2,22 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.73",
-      "tag": "v0.66.73",
-      "date": "2026-12-30",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Platform tooling: a licence issuing workflow for the build host (keys, issue, batch, verify, renew, upload) and a package to run one isolated hub per tenant. Nothing changes for running units and hubs."
-    },
-    {
-      "version": "0.66.74",
-      "tag": "v0.66.74",
-      "date": "2026-12-30",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "VLAN sweep: testing only some VLANs again now updates those rows and keeps the whole matrix of the run; Run all again repeats every VLAN. Registration server deployment package for a host with one address (shared Caddy, site block script with rollback, check script, runbook)."
-    },
-    {
       "version": "0.66.75",
       "tag": "v0.66.75",
       "date": "2026-12-30",
@@ -96,6 +80,22 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Faster pages: scripts are joined into a few cached bundles. The hub reads releases from a primary and a mirror source, with a Test connection button. Units can export a hardware catalogue request. The hub shows units by client, and a revocation import says what it revokes. The unit Hub link page shows the license with Sync now. The registration server delivers revocation lists and has an encrypted backup with a timer. NOT VERIFIED on the real hub and unit."
+    },
+    {
+      "version": "0.66.85",
+      "tag": "v0.66.85",
+      "date": "2026-12-31",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Unit address is compact: network cards as tiles, one row of fields and the Apply button in its own bar. Test machines: Build a newer factory image always answers (Starting, progress, or why it could not start) and says it also brings Debian and all packages up to date. The updates service gets a sync script and timer. NOT VERIFIED on the real hub, unit and updates host."
+    },
+    {
+      "version": "0.66.86",
+      "tag": "v0.66.86",
+      "date": "2026-12-31",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Licenses per client on the hub (term, renewal warnings at 30/15/7 days, observe before enforce, audit trail) and a due-list tool. Tools: windows no longer open off-screen on phones, the Allow buttons are never squeezed, the windows bar fits one row, Wi-Fi tool scrolls into view on phones. Unit Settings no longer overflows sideways. Hub: Wi-Fi point add checks the session first; backup and update no longer block the event loop. NOT VERIFIED on real hardware."
     }
   ]
 }
