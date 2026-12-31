@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.70",
-      "tag": "v0.66.70",
-      "date": "2026-12-30",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "The remaining background loops restart themselves after an error; the file relay recovers from a 404 after a unit restart; the setup hotspot waits while clients are connected; hub Units become cards on a phone, shorter temporary users form, copyable commands and Spanish fixes in Tools. The public update page needs its site folder copied to the server to show English."
-    },
-    {
       "version": "0.66.71",
       "tag": "v0.66.71",
       "date": "2026-12-30",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Hub: the Units detail is a floating window closed with x, Esc or a click outside, so the list keeps its width. The hub holds the client license (import once, units used and allowed, observe mode only), hands it to units whose signature verifies, and shows the real state in About and the footer. Unit: About place card full width with facts two to a line; license limits (units, virtual machines, radios, modules) in observe and on modes, off by default; signed revocation lists; the hub time moves the license clock forward only; the About license line opens Settings. Registration server: health checks the database, status and per-tenant listing, consistent backup, no access log. Reliability: atomic writes for the remaining state files, polling paused in a hidden tab, bad request bodies answer 400 instead of 500. NOT VERIFIED on real devices until installed."
+    },
+    {
+      "version": "0.66.82",
+      "tag": "v0.66.82",
+      "date": "2026-12-30",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Tools page of the unit loads again; License card shows state, days left and limits at a glance with a Sync now button; the hub unit window can be moved; customer logo and product name centred; release notes no longer cut mid-word; hub Units reads the catalog less often; deleting a test machine no longer stalls the unit; Events report buttons, phone top bar and menu search hint fixed. NOT VERIFIED on the real hub and unit."
     }
   ]
 }
