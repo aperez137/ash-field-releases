@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.67",
-      "tag": "v0.66.67",
-      "date": "2026-12-29",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "More of the network tools speak Spanish (where, public, ping, dns, ports, web, neighbors, scan and the Internet part of speed); the hotspot time settings are in the unit compose file; a real-nginx smoke test script for the public update server. The smoke test is not verified until it is run once with docker."
-    },
-    {
       "version": "0.66.68",
       "tag": "v0.66.68",
       "date": "2026-12-29",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "The hub Releases card offers Download for the newest version of the catalog even when the hub already holds an older package, and a version that already failed on this hub needs an extra confirmation. When the new version answers with an HTTP error the update says which one (for example HTTP 403) instead of only did not answer. PDF and Markdown reports for Syslog, the file-server tabs and the unit users (no secrets). The licence public key is copied as a clean PEM block (export-public). The roadmap is brought up to date."
+    },
+    {
+      "version": "0.66.79",
+      "tag": "v0.66.79",
+      "date": "2026-12-30",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Every hub page uses the room of wide screens (centred container, readable text width, people and add-user form side by side, one pair of report buttons), history, events and audit draw 100 rows at a time with sticky headers, the Units page opens a detail panel, 3AV support lists each unit allowance. Unit screens: no blank holes or overflow on Hub link, Users and Audit, phone cards instead of cut tables, a 44 px phone top bar, better contrast, and a Choose file button on Settings Licence that previews tenant, dates and limits before Import. Speed: versioned immutable static links, the language files as one bundle (unit 76 to 40 requests, hub 33 to 16), timeouts on every call, polling paused in a hidden tab, an index on audit(at). Reliability: atomic state-file writes, the network revert note is deleted only after a successful restore, the radio renew no longer blocks the loop, background tasks restart after an error, and an update whose new version answers the same HTTP error five times in a row rolls back early. The licence public key travels inside the release image, so a unit checks a licence with nothing copied by hand. The registration image makes its files readable by the service user."
     }
   ]
 }
