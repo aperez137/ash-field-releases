@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.77",
-      "tag": "v0.66.77",
-      "date": "2026-12-30",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Licence modes (off, observe, on; off by default so nothing changes by itself; a verified licence may ask for more). Hub switch with automatic return: a unit tries a new hub, goes back to the old one if it does not register or is not confirmed, and keeps reporting to the old one for some days. PDF and Markdown reports for the hub (units, events, audit, releases, users, temporary users, files, backups) and an information sheet of the unit."
-    },
-    {
       "version": "0.66.78",
       "tag": "v0.66.78",
       "date": "2026-12-30",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Test machine screen: a light desktop with Terminal, Web browser, close terminals, close browsers, close all and Update; the in-machine Network tools and Remote desktop buttons are gone (the unit's Tools page runs the tools). New unit setting FU_MACHINES_SUDO (full, apt, none) for what an engineer may install. Help texts of invitation duration, licenses by client and the machine desktop; docs/guest-desktop.md. The new bar reaches machines after the factory machine is Reset on a newer image. NOT VERIFIED on a real machine."
+    },
+    {
+      "version": "0.66.89",
+      "tag": "v0.66.89",
+      "date": "2026-12-31",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Signed licence policy: the licence carries enforce (off/observe/on) and the machine rights (full/apt/none), delivered by the hub and applied to new and running test machines; the stricter value wins and a client cannot lower it. Hub shows every unit's licence state, days left, mode and last report, and audits state changes. Settings card Machine rights. NOT VERIFIED on a real unit and hub."
     }
   ]
 }
