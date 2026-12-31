@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.80",
-      "tag": "v0.66.80",
-      "date": "2026-12-30",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Hub: Remote access cell no longer runs over its label; Units list shows name and address with counts in the detail panel, a relative last report, rare actions under More; a flap warning with Fold repeats in History and Events; Files page guide; 3AV support command is a validated form (token through the environment); phone layouts fit 390 px; Backup cards equal height; file pickers styled. Help question mark on every page of the hub and the unit, one helper, closes with Esc, a second press or a click outside. About shows the real license state. Language audit: a glossary (docs/glossary.md) with a test, Spanish for strings that stayed in English, American spelling in English, reports in Spanish complete. Button-by-button walk of every page in EN and ES: lost-contact bar names the hub, search puts an exact title first, License is found by the search. scripts/make_package.py reads the license public key with the standard library only. NOT VERIFIED on the real hub or unit until installed."
-    },
-    {
       "version": "0.66.81",
       "tag": "v0.66.81",
       "date": "2026-12-30",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Settings repair after the first look at 0.66.90 on a real unit: Where this is no longer runs out of its card (fields fill their cells, the 420 px cap is lifted) and goes under the two columns so they stay balanced; Save sits next to its field; Show map and Open in Maps sit on the Save line; a unit with no hub says Not needed in Service lease instead of Missing. NOT VERIFIED on the real unit."
+    },
+    {
+      "version": "0.66.92",
+      "tag": "v0.66.92",
+      "date": "2026-12-31",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Help windows drawn in one format. Hub Settings fixed (it did not open) and in tabs. Licensing status card on unit and hub with the lease activation flow. Lease renewal, lease problems and quiet paying unit alert on the hub. Device identity: units sign their requests, revoke per unit, mode both by default. Download gate with tokens tied to the lease and tenant channels (off by default). Encrypted data partition with a hub-released key (not enabled by default). Tenant hub provisioner and cancel flow in the control plane (dry by default). Everything new is off by default so an update never locks a deployed unit. NOT VERIFIED on a real unit, hub, disk or host."
     }
   ]
 }
