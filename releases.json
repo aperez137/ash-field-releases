@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.83",
-      "tag": "v0.66.83",
-      "date": "2026-12-30",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Report PDF only where a document is handed over, the other pages keep Report .md; reports no longer print a telephone number; Sync now works for administrators; the network card editor no longer spills over the License card; the release notes Show all link sits inside its card. NOT VERIFIED on the real hub and unit."
-    },
-    {
       "version": "0.66.84",
       "tag": "v0.66.84",
       "date": "2026-12-31",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Suspended tenants: a read-only hub with a calm banner (FU_SUSPEND_MODE, off by default). Sign-up and trial: verified email, one trial per business domain, trial caps, reminders, signed payment webhook with a built-in test provider only. Dunning ladder with notices and a payment banner on the unit, and a fresh lease at once after payment (PLATREG_DUNNING, off by default). Vendor-wide Fleet view with alerts and duplicate identity detection, and a read-only customer view in the platform console. Appliance installer: rollback, root checks, time-limited support key, OS auto updates, bench test plan. Forced password change screen fixed; hub Units last column stays visible. Everything new is off by default. NOT VERIFIED on a real unit, hub, host or payment provider."
+    },
+    {
+      "version": "0.66.95",
+      "tag": "v0.66.95",
+      "date": "2026-12-31",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Updates mirror kept in step: one command installs the sync on the updates host, the public page and the hub show how far the mirror is behind, and release.sh says if the mirror caught up. Stripe provider in test mode (signed webhook, checkout and portal sessions, live mode refused until enabled). Readiness check page and the doctor command for unit and hub. Hub: payment trouble chips per unit, a Licensing events timeline, a copy-diagnostic button and next-step buttons. Vendor ISO recipe for the appliance (not built or booted). Everything new is off by default. NOT VERIFIED on a real host, hub, unit or payment account."
     }
   ]
 }
