@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.84",
-      "tag": "v0.66.84",
-      "date": "2026-12-31",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Faster pages: scripts are joined into a few cached bundles. The hub reads releases from a primary and a mirror source, with a Test connection button. Units can export a hardware catalogue request. The hub shows units by client, and a revocation import says what it revokes. The unit Hub link page shows the license with Sync now. The registration server delivers revocation lists and has an encrypted backup with a timer. NOT VERIFIED on the real hub and unit."
-    },
-    {
       "version": "0.66.85",
       "tag": "v0.66.85",
       "date": "2026-12-31",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Updates mirror kept in step: one command installs the sync on the updates host, the public page and the hub show how far the mirror is behind, and release.sh says if the mirror caught up. Stripe provider in test mode (signed webhook, checkout and portal sessions, live mode refused until enabled). Readiness check page and the doctor command for unit and hub. Hub: payment trouble chips per unit, a Licensing events timeline, a copy-diagnostic button and next-step buttons. Vendor ISO recipe for the appliance (not built or booted). Everything new is off by default. NOT VERIFIED on a real host, hub, unit or payment account."
+    },
+    {
+      "version": "0.66.96",
+      "tag": "v0.66.96",
+      "date": "2027-01-01",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Audit release. Lease defaults now match the decided terms (7 days, 14 days offline in total) and the unit shows Expiring during the offline window. A new hub can prepare its lease key and accept the signed payment webhook while it has no subscription record, and a payment after cancellation reactivates inside the window. The hub quiet-unit check now runs; a wrong two-factor code no longer signs the person out; viewers no longer trigger 403s. Top bar stays one row, hub Units table no longer hides columns, wide Audit and Licensing cards, signup page layout. New leasing operator guide and an end-to-end lifecycle test. NOT VERIFIED on real hosts."
     }
   ]
 }
