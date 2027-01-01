@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.85",
-      "tag": "v0.66.85",
-      "date": "2026-12-31",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Unit address is compact: network cards as tiles, one row of fields and the Apply button in its own bar. Test machines: Build a newer factory image always answers (Starting, progress, or why it could not start) and says it also brings Debian and all packages up to date. The updates service gets a sync script and timer. NOT VERIFIED on the real hub, unit and updates host."
-    },
-    {
       "version": "0.66.86",
       "tag": "v0.66.86",
       "date": "2026-12-31",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Audit release. Lease defaults now match the decided terms (7 days, 14 days offline in total) and the unit shows Expiring during the offline window. A new hub can prepare its lease key and accept the signed payment webhook while it has no subscription record, and a payment after cancellation reactivates inside the window. The hub quiet-unit check now runs; a wrong two-factor code no longer signs the person out; viewers no longer trigger 403s. Top bar stays one row, hub Units table no longer hides columns, wide Audit and Licensing cards, signup page layout. New leasing operator guide and an end-to-end lifecycle test. NOT VERIFIED on real hosts."
+    },
+    {
+      "version": "0.66.97",
+      "tag": "v0.66.97",
+      "date": "2027-01-01",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Payment simulator for tests: a Simulator tab in the platform console and a command line tool to make test payments, failures, cancellations and reactivations and to move a simulated clock forward, through the same signed path as real events. Off by default and refused when the provider is not the test one or live payments are on. NOT VERIFIED against a real hub or unit."
     }
   ]
 }
