@@ -2,14 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.86",
-      "tag": "v0.66.86",
-      "date": "2026-12-31",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Licenses per client on the hub (term, renewal warnings at 30/15/7 days, observe before enforce, audit trail) and a due-list tool. Tools: windows no longer open off-screen on phones, the Allow buttons are never squeezed, the windows bar fits one row, Wi-Fi tool scrolls into view on phones. Unit Settings no longer overflows sideways. Hub: Wi-Fi point add checks the session first; backup and update no longer block the event loop. NOT VERIFIED on real hardware."
-    },
-    {
       "version": "0.66.87",
       "tag": "v0.66.87",
       "date": "2026-12-31",
@@ -96,6 +88,14 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Payment simulator for tests: a Simulator tab in the platform console and a command line tool to make test payments, failures, cancellations and reactivations and to move a simulated clock forward, through the same signed path as real events. Off by default and refused when the provider is not the test one or live payments are on. NOT VERIFIED against a real hub or unit."
+    },
+    {
+      "version": "0.66.98",
+      "tag": "v0.66.98",
+      "date": "2027-01-01",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Tools repair release. The Tools in the machines check no longer hangs: each machine answers or times out with a reason, and Update works or says why not. Run all runs every window. Tool windows stop at a limit with Cancel and Retry. Help tables wrap and no longer get cut. Packet capture has a draggable divider. Tool rows no longer clip or overlap. Security: option injection in capture, ping and dns refused, web check limited to http and https, outside destinations with ports or IPv6 now need the yes, a removed licence no longer lifts the lock. New security review document. Fixes a bug of 0.66.96 and 0.66.97 in the page error handling that showed body stream already read instead of the real message. Hub: failed and queued updates say what to do, Check now names the kind of failure, Settings tabs show Licensing and Readiness, temporary user form is shorter. Unit: machines table fits at 1280. NOT VERIFIED on real machines."
     }
   ]
 }
