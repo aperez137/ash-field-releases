@@ -2,22 +2,6 @@
   "channel": "stable",
   "releases": [
     {
-      "version": "0.66.87",
-      "tag": "v0.66.87",
-      "date": "2026-12-31",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Invitation links: the duration is chosen from a list of usual times (15 min to 3 days) or typed freely (30s, 45m, 2h, 1d; a bare number is minutes), with a grey example. NOT VERIFIED on the real hub."
-    },
-    {
-      "version": "0.66.88",
-      "tag": "v0.66.88",
-      "date": "2026-12-31",
-      "min_from": "0.41.0",
-      "manual_steps": [],
-      "notes": "Test machine screen: a light desktop with Terminal, Web browser, close terminals, close browsers, close all and Update; the in-machine Network tools and Remote desktop buttons are gone (the unit's Tools page runs the tools). New unit setting FU_MACHINES_SUDO (full, apt, none) for what an engineer may install. Help texts of invitation duration, licenses by client and the machine desktop; docs/guest-desktop.md. The new bar reaches machines after the factory machine is Reset on a newer image. NOT VERIFIED on a real machine."
-    },
-    {
       "version": "0.66.89",
       "tag": "v0.66.89",
       "date": "2026-12-31",
@@ -96,6 +80,22 @@
       "min_from": "0.41.0",
       "manual_steps": [],
       "notes": "Tools repair release. The Tools in the machines check no longer hangs: each machine answers or times out with a reason, and Update works or says why not. Run all runs every window. Tool windows stop at a limit with Cancel and Retry. Help tables wrap and no longer get cut. Packet capture has a draggable divider. Tool rows no longer clip or overlap. Security: option injection in capture, ping and dns refused, web check limited to http and https, outside destinations with ports or IPv6 now need the yes, a removed licence no longer lifts the lock. New security review document. Fixes a bug of 0.66.96 and 0.66.97 in the page error handling that showed body stream already read instead of the real message. Hub: failed and queued updates say what to do, Check now names the kind of failure, Settings tabs show Licensing and Readiness, temporary user form is shorter. Unit: machines table fits at 1280. NOT VERIFIED on real machines."
+    },
+    {
+      "version": "0.66.99",
+      "tag": "v0.66.99",
+      "date": "2027-01-02",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Mosaic: the Grid arrangement shares the page (one window fills it, two sit side by side, up to four make two by two, never narrower than 520 px), and a tool window starts with a narrow options column and a wide answer; all dividers and window sizes stay adjustable by hand."
+    },
+    {
+      "version": "0.66.100",
+      "tag": "v0.66.100",
+      "date": "2027-01-02",
+      "min_from": "0.41.0",
+      "manual_steps": [],
+      "notes": "Public sign-up and demo request, the client's buy page after the trial (test or Stripe checkout), a configurable SMTP mail adapter, demos created by hand; a Demos console for the vendor (extend, suspend, reactivate, convert, delete, evidence); payment events relayed to each tenant hub and lease reports from hubs in Fleet; docs/go-live-plan.md; Wi-Fi verdict and network comparison and table fixes; hub Releases buttons only for admins, compact Consoles column, invalid VLAN file says why, lease and offline hours shown apart; page audit script."
     }
   ]
 }
